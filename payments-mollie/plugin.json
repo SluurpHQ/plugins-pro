@@ -1,0 +1,22 @@
+{
+  "name": "payments-mollie",
+  "title": "Mollie",
+  "version": "0.1.1",
+  "icon": "icon:card",
+  "description": "Mollie for the payments plugin: each payment on Mollie's checkout, with cards, Bancontact, iDEAL and the rest Mollie offers. Its webhook only names a payment, which is then asked of Mollie.",
+  "pitch": "Take payments with Mollie: cards, Bancontact, iDEAL and more.",
+  "kind": "integration",
+  "category": "commerce",
+  "keywords": [
+    "mollie",
+    "bancontact",
+    "ideal",
+    "cards"
+  ],
+  "license": "MIT",
+  "sluurp": ">=0.4.0",
+  "main": "server/mollie.ts",
+  "deps": {
+    "payments": "^0.1.0"
+  }
+}

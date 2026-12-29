@@ -1,0 +1,92 @@
+{
+  "payments.no-payee": {
+    "en": "No such payee: {id}.",
+    "fr": "Bénéficiaire introuvable : {id}.",
+    "ro": "Nu există beneficiarul: {id}.",
+    "de": "Kein solcher Zahlungsempfänger: {id}."
+  },
+  "payments.not-found": {
+    "en": "No such payment: {id}.",
+    "fr": "Paiement introuvable : {id}.",
+    "ro": "Nu există plata: {id}.",
+    "de": "Keine solche Zahlung: {id}."
+  },
+  "payments.payee-name": {
+    "en": "A payee needs a name.",
+    "fr": "Un bénéficiaire doit avoir un nom.",
+    "ro": "Un beneficiar are nevoie de un nume.",
+    "de": "Ein Zahlungsempfänger braucht einen Namen."
+  },
+  "payments.provider": {
+    "en": "Payments go through stripe, mollie or paddle.",
+    "fr": "Les paiements passent par stripe, mollie ou paddle.",
+    "ro": "Plățile se fac prin stripe, mollie sau paddle.",
+    "de": "Zahlungen laufen über stripe, mollie oder paddle."
+  },
+  "payments.sign-in": {
+    "en": "Sign in to pay.",
+    "fr": "Connectez-vous pour payer.",
+    "ro": "Autentificați-vă pentru a plăti.",
+    "de": "Melden Sie sich an, um zu bezahlen."
+  },
+  "payments.back-page": {
+    "en": "Say which page to come back to.",
+    "fr": "Indiquez la page de retour.",
+    "ro": "Indicați pagina de revenire.",
+    "de": "Geben Sie die Rücksprungseite an."
+  },
+  "payments.not-online": {
+    "en": "{name} does not take payments online.",
+    "fr": "{name} n'accepte pas les paiements en ligne.",
+    "ro": "{name} nu acceptă plăți online.",
+    "de": "{name} nimmt keine Online-Zahlungen an."
+  },
+  "payments.provider-error": {
+    "en": "{provider}: {error}",
+    "fr": "{provider} : {error}",
+    "ro": "{provider}: {error}",
+    "de": "{provider}: {error}"
+  },
+  "payments.no-pay-page": {
+    "en": "{provider} gave no page to pay on.",
+    "fr": "{provider} n'a pas fourni de page de paiement.",
+    "ro": "{provider} nu a oferit o pagină de plată.",
+    "de": "{provider} hat keine Zahlungsseite geliefert."
+  },
+  "payments.not-signed": {
+    "en": "Not signed by the payment provider.",
+    "fr": "Non signé par le prestataire de paiement.",
+    "ro": "Nu este semnat de furnizorul de plăți.",
+    "de": "Nicht vom Zahlungsanbieter signiert."
+  },
+  "payments.not-allowed": {
+    "en": "Paying here is not open to you.",
+    "fr": "Payer ici ne vous est pas ouvert.",
+    "ro": "Plata aici nu vă este permisă.",
+    "de": "Bezahlen ist hier für Sie nicht möglich."
+  },
+  "payments.amount-range": {
+    "en": "An amount between 0.50 and 10,000.",
+    "fr": "Un montant entre 0,50 et 10 000.",
+    "ro": "O sumă între 0,50 și 10.000.",
+    "de": "Ein Betrag zwischen 0,50 und 10.000."
+  },
+  "payments.what-for": {
+    "en": "Say what is being paid for, in at most 200 characters.",
+    "fr": "Indiquez ce qui est payé, en 200 caractères au plus.",
+    "ro": "Spuneți pentru ce se plătește, în cel mult 200 de caractere.",
+    "de": "Sagen Sie in höchstens 200 Zeichen, wofür gezahlt wird."
+  },
+  "payments.no-provider": {
+    "en": "No payment provider called {provider} is installed: add its plugin (payments-{provider}).",
+    "fr": "Aucun prestataire de paiement nommé {provider} n'est installé : ajoutez son extension (payments-{provider}).",
+    "ro": "Niciun furnizor de plăți numit {provider} nu este instalat: adăugați extensia lui (payments-{provider}).",
+    "de": "Kein Zahlungsanbieter namens {provider} ist installiert: Fügen Sie sein Plugin hinzu (payments-{provider})."
+  },
+  "payments.no-connect": {
+    "en": "{provider} does not pay sellers: a marketplace needs a provider with connected accounts, such as Stripe.",
+    "fr": "{provider} ne paie pas les vendeurs : une place de marché a besoin d'un prestataire à comptes connectés, comme Stripe.",
+    "ro": "{provider} nu plătește vânzătorii: o piață are nevoie de un furnizor cu conturi conectate, cum este Stripe.",
+    "de": "{provider} zahlt keine Verkäufer aus: Ein Marktplatz braucht einen Anbieter mit verbundenen Konten, etwa Stripe."
+  }
+}

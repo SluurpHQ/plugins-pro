@@ -1,0 +1,7 @@
+.e2e/
+.sluurp/
+.sluurp-keys/
+node_modules/
+__pycache__/
+test-results/
+playwright-report/

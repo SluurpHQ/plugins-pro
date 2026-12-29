@@ -1,0 +1,26 @@
+{
+  "name": "billing",
+  "version": "0.2.3",
+  "icon": "svg:M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM2 10h20",
+  "description": "Billing: issuers, a catalogue, subscriptions and charges, invoice runs with payment references and QR codes, payments matched from bank statements or paid online, wallets, reminders and tax certificates.",
+  "kind": "feature",
+  "category": "commerce",
+  "keywords": [
+    "invoices",
+    "billing",
+    "payments",
+    "wallet",
+    "subscriptions"
+  ],
+  "license": "MIT",
+  "sluurp": ">=0.3.0",
+  "routes": [
+    {
+      "base": "/api/billing"
+    }
+  ],
+  "deps": {
+    "payments": "^0.1.0"
+  },
+  "title": "Invoicing"
+}

@@ -1,0 +1,22 @@
+{
+  "collections": [
+    {
+      "name": "_store_codes",
+      "schema": [
+        { "name": "code", "type": "text", "required": true },
+        { "name": "product", "type": "text" },
+        { "name": "percent", "type": "number", "required": true },
+        { "name": "name", "type": "text" },
+        { "name": "purchase", "type": "text" },
+        { "name": "held_at", "type": "text" },
+        { "name": "used_at", "type": "text" },
+        { "name": "used_by", "type": "text" },
+        { "name": "voided", "type": "bool" }
+      ],
+      "indexes": [
+        { "name": "by_code", "fields": ["code"], "unique": true },
+        { "name": "by_purchase", "fields": ["purchase"] }
+      ]
+    }
+  ]
+}

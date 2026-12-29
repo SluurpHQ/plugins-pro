@@ -1,0 +1,58 @@
+{
+  "collections": [
+    {
+      "name": "_store_licences",
+      "schema": [
+        {
+          "name": "purchase",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "entitlement",
+          "type": "text"
+        },
+        {
+          "name": "name",
+          "type": "text"
+        },
+        {
+          "name": "email",
+          "type": "text"
+        },
+        {
+          "name": "owner",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "product",
+          "type": "text"
+        },
+        {
+          "name": "key",
+          "type": "text"
+        },
+        {
+          "name": "ref",
+          "type": "text"
+        }
+      ],
+      "indexes": [
+        {
+          "name": "by_purchase",
+          "fields": [
+            "purchase"
+          ],
+          "unique": true
+        },
+        {
+          "name": "by_owner",
+          "fields": [
+            "owner"
+          ]
+        }
+      ]
+    }
+  ]
+}

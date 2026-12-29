@@ -1,0 +1,23 @@
+{
+  "collections": [
+    {
+      "name": "_pages_agent_runs",
+      "schema": [
+        { "name": "page", "type": "text", "required": true },
+        { "name": "author", "type": "text" },
+        { "name": "prompt", "type": "text" },
+        { "name": "summary", "type": "text" },
+        { "name": "steps", "type": "text" },
+        { "name": "proposals", "type": "text" },
+        { "name": "error", "type": "text" },
+        { "name": "applied", "type": "number" },
+        { "name": "undone", "type": "bool" },
+        { "name": "undo", "type": "text" },
+        { "name": "asked", "type": "text" },
+        { "name": "applied_at", "type": "text" },
+        { "name": "undone_at", "type": "text" }
+      ],
+      "indexes": [{ "name": "by_page", "fields": ["page", "created_at"] }]
+    }
+  ]
+}

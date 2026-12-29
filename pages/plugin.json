@@ -1,0 +1,36 @@
+{
+  "name": "pages",
+  "version": "0.3.3",
+  "icon": "svg:M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5",
+  "description": "Pages: a wiki of pages with blocks and tables, nested, searched, with a history, notes and an optional model to help write them.",
+  "kind": "feature",
+  "category": "content",
+  "keywords": [
+    "wiki",
+    "pages",
+    "tables",
+    "notes",
+    "agent"
+  ],
+  "license": "MIT",
+  "sluurp": ">=0.3.0",
+  "deps": {
+    "blocks": "^0.2.3",
+    "npm:@chenglou/pretext": "^0.0.9",
+    "npm:d3-force": "^3.0.0",
+    "pins": "^0.1.0"
+  },
+  "routes": [
+    {
+      "base": "/api/pages",
+      "maxBody": 10
+    },
+    {
+      "base": "/api",
+      "paths": [
+        "shared/*",
+        "shared/*/cover"
+      ]
+    }
+  ]
+}

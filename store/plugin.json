@@ -1,0 +1,30 @@
+{
+  "name": "store",
+  "icon": "icon:card",
+  "version": "0.2.11",
+  "description": "Sell digital goods: products with editions and add-ons, sellers paid through Stripe Connect with a platform fee, purchases, entitlements, reviews, and delivery to buyers only (content, files, release keys), and licence keys issued through the Licences plugin when it is installed.",
+  "pitch": "Sell e-books, courses, templates, downloads and plugins, and deliver them to buyers only.",
+  "kind": "feature",
+  "category": "commerce",
+  "keywords": [
+    "store",
+    "products",
+    "stripe connect",
+    "entitlements",
+    "digital goods",
+    "marketplace"
+  ],
+  "license": "MIT",
+  "sluurp": ">=0.3.0",
+  "routes": [
+    {
+      "base": "/api/commerce",
+      "maxBody": 64
+    }
+  ],
+  "deps": {
+    "storefront": "^0.2.3",
+    "payments": "^0.1.0"
+  },
+  "title": "Store"
+}

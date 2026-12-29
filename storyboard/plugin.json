@@ -1,0 +1,23 @@
+{
+  "name": "storyboard",
+  "title": "Storyboard",
+  "icon": "icon:component",
+  "version": "0.2.0",
+  "description": "The Storyboard in the admin: the UI kit's components and an app's own, each story in frames at any device size, with its props, its code, a playground, tests and design review.",
+  "kind": "feature",
+  "category": "developer",
+  "keywords": [
+    "storyboard",
+    "components",
+    "stories",
+    "kit",
+    "playground"
+  ],
+  "license": "MIT",
+  "sluurp": ">=0.3.0",
+  "deps": {
+    "studio": "^0.2.0"
+  },
+  "dev": true,
+  "pitch": "Every component in frames at any size, with its props, code, tests and design review."
+}

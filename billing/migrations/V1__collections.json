@@ -1,0 +1,122 @@
+{
+  "collections": [
+    {
+      "name": "_billing_issuers",
+      "schema": [{ "name": "data", "type": "json", "required": true }]
+    },
+    {
+      "name": "_billing_items",
+      "schema": [
+        { "name": "issuer", "type": "text", "required": true },
+        { "name": "code", "type": "text" },
+        { "name": "label", "type": "text", "required": true },
+        { "name": "section", "type": "text" },
+        { "name": "unit", "type": "text" },
+        { "name": "price_cents", "type": "number" },
+        { "name": "deductible", "type": "bool" },
+        { "name": "reservable", "type": "bool" },
+        { "name": "active", "type": "bool" }
+      ],
+      "indexes": [{ "name": "by_issuer", "fields": ["issuer", "section"] }]
+    },
+    {
+      "name": "_billing_subscriptions",
+      "schema": [
+        { "name": "account", "type": "text", "required": true },
+        { "name": "item", "type": "text", "required": true },
+        { "name": "weekdays", "type": "text" },
+        { "name": "quantity", "type": "number" },
+        { "name": "start", "type": "text" },
+        { "name": "end_date", "type": "text" }
+      ],
+      "indexes": [{ "name": "by_account", "fields": ["account", "start"] }, { "name": "by_item", "fields": ["item"] }]
+    },
+    {
+      "name": "_billing_charges",
+      "schema": [
+        { "name": "issuer", "type": "text", "required": true },
+        { "name": "account", "type": "text", "required": true },
+        { "name": "item", "type": "text" },
+        { "name": "subscription", "type": "text" },
+        { "name": "period", "type": "text" },
+        { "name": "code", "type": "text" },
+        { "name": "label", "type": "text" },
+        { "name": "detail", "type": "text" },
+        { "name": "section", "type": "text" },
+        { "name": "quantity", "type": "number" },
+        { "name": "unit_cents", "type": "number" },
+        { "name": "amount_cents", "type": "number" },
+        { "name": "date", "type": "text" },
+        { "name": "invoice", "type": "text" },
+        { "name": "by", "type": "text" }
+      ],
+      "indexes": [
+        { "name": "by_account", "fields": ["account", "invoice"] },
+        { "name": "by_invoice", "fields": ["invoice"] },
+        { "name": "by_issuer", "fields": ["issuer", "invoice", "date"] },
+        { "name": "by_subscription", "fields": ["subscription", "period"] }
+      ]
+    },
+    {
+      "name": "_billing_invoices",
+      "schema": [
+        { "name": "issuer", "type": "text", "required": true },
+        { "name": "number", "type": "text" },
+        { "name": "seq", "type": "number" },
+        { "name": "year", "type": "number" },
+        { "name": "account", "type": "text" },
+        { "name": "accounts", "type": "text" },
+        { "name": "date", "type": "text" },
+        { "name": "due", "type": "text" },
+        { "name": "period_from", "type": "text" },
+        { "name": "period_to", "type": "text" },
+        { "name": "title", "type": "text" },
+        { "name": "total_cents", "type": "number" },
+        { "name": "previous_cents", "type": "number" },
+        { "name": "reference", "type": "text" },
+        { "name": "paid_cents", "type": "number" },
+        { "name": "cancelled", "type": "bool" },
+        { "name": "reminders", "type": "number" },
+        { "name": "reminded", "type": "text" }
+      ],
+      "indexes": [
+        { "name": "by_account", "fields": ["account", "date"] },
+        { "name": "by_issuer", "fields": ["issuer", "year", "seq"] },
+        { "name": "by_reference", "fields": ["reference"] },
+        { "name": "by_due", "fields": ["due"] }
+      ]
+    },
+    {
+      "name": "_billing_payments",
+      "schema": [
+        { "name": "issuer", "type": "text", "required": true },
+        { "name": "account", "type": "text" },
+        { "name": "invoice", "type": "text" },
+        { "name": "amount_cents", "type": "number" },
+        { "name": "date", "type": "text" },
+        { "name": "method", "type": "text" },
+        { "name": "reference", "type": "text" },
+        { "name": "purpose", "type": "text" },
+        { "name": "provider", "type": "text" },
+        { "name": "provider_id", "type": "text" },
+        { "name": "by", "type": "text" }
+      ],
+      "indexes": [{ "name": "by_account", "fields": ["account", "date"] }, { "name": "by_invoice", "fields": ["invoice"] }, { "name": "by_issuer", "fields": ["issuer", "account"] }]
+    },
+    {
+      "name": "_billing_wallet",
+      "schema": [
+        { "name": "issuer", "type": "text", "required": true },
+        { "name": "account", "type": "text", "required": true },
+        { "name": "amount_cents", "type": "number" },
+        { "name": "kind", "type": "text" },
+        { "name": "label", "type": "text" },
+        { "name": "item", "type": "text" },
+        { "name": "date", "type": "text" },
+        { "name": "reference", "type": "text" },
+        { "name": "cancelled", "type": "bool" }
+      ],
+      "indexes": [{ "name": "by_account", "fields": ["account", "date"] }, { "name": "by_reference", "fields": ["reference"] }, { "name": "reserved", "fields": ["account", "item", "kind"] }]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "pages.mail-published": {
+    "en": "{who} published “{page}”",
+    "fr": "{who} a publié « {page} »",
+    "ro": "{who} a publicat „{page}”",
+    "de": "{who} hat „{page}“ veröffentlicht"
+  },
+  "pages.mail-open": {
+    "en": "Read it here:",
+    "fr": "À lire ici :",
+    "ro": "Citește aici:",
+    "de": "Hier lesen:"
+  },
+  "pages.mail-footer": {
+    "en": "You get these because you asked to, in Pages. You can turn them off there.",
+    "fr": "Vous recevez ces messages parce que vous l'avez demandé dans Pages. Vous pouvez les désactiver là.",
+    "ro": "Primești aceste mesaje pentru că le-ai cerut în Pagini. Le poți opri de acolo.",
+    "de": "Sie erhalten diese, weil Sie es unter Seiten gewünscht haben. Dort können Sie sie abschalten."
+  },
+  "pages.mail-replied": {
+    "en": "{who} answered your note on “{page}”",
+    "fr": "{who} a répondu à votre note sur « {page} »",
+    "ro": "{who} a răspuns notei tale din „{page}”",
+    "de": "{who} hat auf Ihre Notiz zu „{page}“ geantwortet"
+  },
+  "pages.mail-commented": {
+    "en": "{who} commented on “{page}”",
+    "fr": "{who} a commenté « {page} »",
+    "ro": "{who} a comentat „{page}”",
+    "de": "{who} hat „{page}“ kommentiert"
+  },
+  "pages.mail-digest-intro": {
+    "en": "Since the last letter:",
+    "fr": "Depuis le dernier message :",
+    "ro": "De la ultimul mesaj:",
+    "de": "Seit der letzten Nachricht:"
+  },
+  "pages.mail-digest": {
+    "en": "{n} new on your pages",
+    "fr": "{n} nouveautés sur vos pages",
+    "ro": "{n} noutăți în paginile tale",
+    "de": "{n} Neues auf Ihren Seiten"
+  }
+}

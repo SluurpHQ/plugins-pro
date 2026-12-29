@@ -1,0 +1,19 @@
+{
+  "name": "studio",
+  "title": "Studio",
+  "version": "0.2.0",
+  "description": "What the Storyboard and Hawkeye share: frames at any device size on a canvas, the kit agent that makes and changes components, and designer-eye's review. Its devices are set on the Preferences screen.",
+  "kind": "component",
+  "category": "developer",
+  "keywords": [
+    "frames",
+    "devices",
+    "agent",
+    "design review"
+  ],
+  "license": "MIT",
+  "sluurp": ">=0.3.0",
+  "deps": {},
+  "dev": true,
+  "pitch": "Frames, devices, the kit agent and design review that the Storyboard and Hawkeye share."
+}

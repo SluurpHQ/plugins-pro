@@ -1,0 +1,590 @@
+{
+  "blocks.board": {
+    "en": "Board",
+    "fr": "Tableau blanc",
+    "ro": "Tablă",
+    "de": "Whiteboard"
+  },
+  "board.canvas": {
+    "en": "Board",
+    "fr": "Tableau blanc",
+    "ro": "Tablă",
+    "de": "Whiteboard"
+  },
+  "board.tools": {
+    "en": "Board tools",
+    "fr": "Outils du tableau",
+    "ro": "Unelte tablă",
+    "de": "Werkzeuge"
+  },
+  "board.section": {
+    "en": "Section",
+    "fr": "Section",
+    "ro": "Secțiune",
+    "de": "Bereich"
+  },
+  "board.tool.select": {
+    "en": "Select (V)",
+    "fr": "Sélectionner (V)",
+    "ro": "Selectează (V)",
+    "de": "Auswählen (V)"
+  },
+  "board.tool.hand": {
+    "en": "Move the view (H, or hold Space)",
+    "fr": "Déplacer la vue (H, ou Espace)",
+    "ro": "Mută vederea (H sau Spațiu)",
+    "de": "Ansicht verschieben (H oder Leertaste)"
+  },
+  "board.tool.sticky": {
+    "en": "Sticky note (S)",
+    "fr": "Note (S)",
+    "ro": "Notiță (S)",
+    "de": "Haftnotiz (S)"
+  },
+  "board.tool.text": {
+    "en": "Text (T)",
+    "fr": "Texte (T)",
+    "ro": "Text (T)",
+    "de": "Text (T)"
+  },
+  "board.tool.shape": {
+    "en": "Shape (R)",
+    "fr": "Forme (R)",
+    "ro": "Formă (R)",
+    "de": "Form (R)"
+  },
+  "board.tool.section": {
+    "en": "Section (F)",
+    "fr": "Section (F)",
+    "ro": "Secțiune (F)",
+    "de": "Bereich (F)"
+  },
+  "board.colour": {
+    "en": "Colour",
+    "fr": "Couleur",
+    "ro": "Culoare",
+    "de": "Farbe"
+  },
+  "board.colour.yellow": {
+    "en": "Yellow",
+    "fr": "Jaune",
+    "ro": "Galben",
+    "de": "Gelb"
+  },
+  "board.colour.orange": {
+    "en": "Orange",
+    "fr": "Orange",
+    "ro": "Portocaliu",
+    "de": "Orange"
+  },
+  "board.colour.pink": {
+    "en": "Pink",
+    "fr": "Rose",
+    "ro": "Roz",
+    "de": "Rosa"
+  },
+  "board.colour.purple": {
+    "en": "Purple",
+    "fr": "Violet",
+    "ro": "Mov",
+    "de": "Lila"
+  },
+  "board.colour.blue": {
+    "en": "Blue",
+    "fr": "Bleu",
+    "ro": "Albastru",
+    "de": "Blau"
+  },
+  "board.colour.green": {
+    "en": "Green",
+    "fr": "Vert",
+    "ro": "Verde",
+    "de": "Grün"
+  },
+  "board.colour.gray": {
+    "en": "Gray",
+    "fr": "Gris",
+    "ro": "Gri",
+    "de": "Grau"
+  },
+  "board.shape.sticky": {
+    "en": "Sticky note",
+    "fr": "Note",
+    "ro": "Notiță",
+    "de": "Haftnotiz"
+  },
+  "board.shape.rect": {
+    "en": "Rectangle",
+    "fr": "Rectangle",
+    "ro": "Dreptunghi",
+    "de": "Rechteck"
+  },
+  "board.shape.ellipse": {
+    "en": "Ellipse",
+    "fr": "Ellipse",
+    "ro": "Elipsă",
+    "de": "Ellipse"
+  },
+  "board.shape.diamond": {
+    "en": "Diamond",
+    "fr": "Losange",
+    "ro": "Romb",
+    "de": "Raute"
+  },
+  "board.zoom-in": {
+    "en": "Zoom in",
+    "fr": "Zoom avant",
+    "ro": "Mărește",
+    "de": "Vergrößern"
+  },
+  "board.zoom-out": {
+    "en": "Zoom out",
+    "fr": "Zoom arrière",
+    "ro": "Micșorează",
+    "de": "Verkleinern"
+  },
+  "board.fit": {
+    "en": "Show everything",
+    "fr": "Tout afficher",
+    "ro": "Arată tot",
+    "de": "Alles zeigen"
+  },
+  "board.tool.connector": {
+    "en": "Connector (C): drag from one thing to another",
+    "fr": "Connecteur (C) : glisser d'un élément à un autre",
+    "ro": "Conector (C): trage de la un element la altul",
+    "de": "Verbinder (C): von einem Element zum anderen ziehen"
+  },
+  "board.tool.stamp": {
+    "en": "Vote with a stamp (B)",
+    "fr": "Voter avec un tampon (B)",
+    "ro": "Votează cu o ștampilă (B)",
+    "de": "Mit Stempel abstimmen (B)"
+  },
+  "board.clear-votes": {
+    "en": "Clear votes",
+    "fr": "Effacer les votes",
+    "ro": "Șterge voturile",
+    "de": "Stimmen löschen"
+  },
+  "board.timer": {
+    "en": "Timer",
+    "fr": "Minuteur",
+    "ro": "Cronometru",
+    "de": "Timer"
+  },
+  "board.timer.more": {
+    "en": "One minute more",
+    "fr": "Une minute de plus",
+    "ro": "Încă un minut",
+    "de": "Eine Minute mehr"
+  },
+  "board.timer.pause": {
+    "en": "Pause",
+    "fr": "Pause",
+    "ro": "Pauză",
+    "de": "Pause"
+  },
+  "board.timer.go": {
+    "en": "Go on",
+    "fr": "Reprendre",
+    "ro": "Continuă",
+    "de": "Weiter"
+  },
+  "board.timer.stop": {
+    "en": "Stop the timer",
+    "fr": "Arrêter le minuteur",
+    "ro": "Oprește cronometrul",
+    "de": "Timer beenden"
+  },
+  "board.timer.minutes": {
+    "en": "{{n}} min",
+    "fr": "{{n}} min",
+    "ro": "{{n}} min",
+    "de": "{{n}} Min."
+  },
+  "board.tool.pen": {
+    "en": "Pen (P)",
+    "fr": "Stylo (P)",
+    "ro": "Stilou (P)",
+    "de": "Stift (P)"
+  },
+  "board.tool.eraser": {
+    "en": "Eraser (E): rub out pen strokes",
+    "fr": "Gomme (E) : efface les traits",
+    "ro": "Radieră (E): șterge liniile",
+    "de": "Radierer (E): Striche entfernen"
+  },
+  "board.tool.laser": {
+    "en": "Laser pointer (K): show everybody where to look",
+    "fr": "Pointeur laser (K) : montrer où regarder",
+    "ro": "Indicator laser (K): arată tuturor unde să privească",
+    "de": "Laserpointer (K): allen zeigen, wohin sie schauen"
+  },
+  "board.image": {
+    "en": "Picture",
+    "fr": "Image",
+    "ro": "Imagine",
+    "de": "Bild"
+  },
+  "board.width": {
+    "en": "Width {{n}}",
+    "fr": "Épaisseur {{n}}",
+    "ro": "Grosime {{n}}",
+    "de": "Breite {{n}}"
+  },
+  "board.ink.ink": {
+    "en": "Ink",
+    "fr": "Encre",
+    "ro": "Cerneală",
+    "de": "Tinte"
+  },
+  "board.ink.red": {
+    "en": "Red",
+    "fr": "Rouge",
+    "ro": "Roșu",
+    "de": "Rot"
+  },
+  "board.ink.blue": {
+    "en": "Blue",
+    "fr": "Bleu",
+    "ro": "Albastru",
+    "de": "Blau"
+  },
+  "board.ink.green": {
+    "en": "Green",
+    "fr": "Vert",
+    "ro": "Verde",
+    "de": "Grün"
+  },
+  "board.ink.orange": {
+    "en": "Orange",
+    "fr": "Orange",
+    "ro": "Portocaliu",
+    "de": "Orange"
+  },
+  "board.ink.purple": {
+    "en": "Purple",
+    "fr": "Violet",
+    "ro": "Mov",
+    "de": "Lila"
+  },
+  "board.tool.mind": {
+    "en": "Mind map (M): Tab adds a branch, Enter one beside it",
+    "fr": "Carte mentale (M) : Tab ajoute une branche, Entrée une voisine",
+    "ro": "Hartă mentală (M): Tab adaugă o ramură, Enter una alături",
+    "de": "Mindmap (M): Tab fügt einen Zweig hinzu, Enter einen daneben"
+  },
+  "board.ideas": {
+    "en": "Ideas",
+    "fr": "Idées",
+    "ro": "Idei",
+    "de": "Ideen"
+  },
+  "board.ideas.thinking": {
+    "en": "Thinking…",
+    "fr": "Réflexion…",
+    "ro": "Mă gândesc…",
+    "de": "Denke nach…"
+  },
+  "board.style": {
+    "en": "Style",
+    "fr": "Style",
+    "ro": "Stil",
+    "de": "Stil"
+  },
+  "board.style.stroke": {
+    "en": "Stroke",
+    "fr": "Trait",
+    "ro": "Contur",
+    "de": "Linie"
+  },
+  "board.style.background": {
+    "en": "Background",
+    "fr": "Fond",
+    "ro": "Fundal",
+    "de": "Hintergrund"
+  },
+  "board.style.fill": {
+    "en": "Fill",
+    "fr": "Remplissage",
+    "ro": "Umplere",
+    "de": "Füllung"
+  },
+  "board.style.width": {
+    "en": "Stroke width",
+    "fr": "Épaisseur",
+    "ro": "Grosime",
+    "de": "Linienstärke"
+  },
+  "board.style.dashes": {
+    "en": "Stroke style",
+    "fr": "Style de trait",
+    "ro": "Stil linie",
+    "de": "Linienstil"
+  },
+  "board.style.sloppiness": {
+    "en": "Sloppiness",
+    "fr": "Tracé à main levée",
+    "ro": "Neglijență",
+    "de": "Skizzenhaft"
+  },
+  "board.style.edges": {
+    "en": "Edges",
+    "fr": "Coins",
+    "ro": "Colțuri",
+    "de": "Ecken"
+  },
+  "board.style.arrows": {
+    "en": "Arrowheads",
+    "fr": "Pointes de flèche",
+    "ro": "Vârfuri de săgeată",
+    "de": "Pfeilspitzen"
+  },
+  "board.style.opacity": {
+    "en": "Opacity",
+    "fr": "Opacité",
+    "ro": "Opacitate",
+    "de": "Deckkraft"
+  },
+  "board.style.layers": {
+    "en": "Layers",
+    "fr": "Plans",
+    "ro": "Straturi",
+    "de": "Ebenen"
+  },
+  "board.fill.none": {
+    "en": "None",
+    "fr": "Aucun",
+    "ro": "Fără",
+    "de": "Keiner"
+  },
+  "board.fill.card": {
+    "en": "Plain",
+    "fr": "Uni",
+    "ro": "Simplu",
+    "de": "Schlicht"
+  },
+  "board.fill.pink": {
+    "en": "Pink",
+    "fr": "Rose",
+    "ro": "Roz",
+    "de": "Rosa"
+  },
+  "board.fill.green": {
+    "en": "Green",
+    "fr": "Vert",
+    "ro": "Verde",
+    "de": "Grün"
+  },
+  "board.fill.blue": {
+    "en": "Blue",
+    "fr": "Bleu",
+    "ro": "Albastru",
+    "de": "Blau"
+  },
+  "board.fill.yellow": {
+    "en": "Yellow",
+    "fr": "Jaune",
+    "ro": "Galben",
+    "de": "Gelb"
+  },
+  "board.fill-style.hachure": {
+    "en": "Hatched",
+    "fr": "Hachuré",
+    "ro": "Hașurat",
+    "de": "Schraffiert"
+  },
+  "board.fill-style.cross": {
+    "en": "Cross-hatched",
+    "fr": "Quadrillé",
+    "ro": "Hașurat încrucișat",
+    "de": "Kreuzschraffiert"
+  },
+  "board.fill-style.solid": {
+    "en": "Solid",
+    "fr": "Plein",
+    "ro": "Plin",
+    "de": "Voll"
+  },
+  "board.dash.solid": {
+    "en": "Solid",
+    "fr": "Continu",
+    "ro": "Continuă",
+    "de": "Durchgezogen"
+  },
+  "board.dash.dashed": {
+    "en": "Dashed",
+    "fr": "Tirets",
+    "ro": "Întreruptă",
+    "de": "Gestrichelt"
+  },
+  "board.dash.dotted": {
+    "en": "Dotted",
+    "fr": "Pointillé",
+    "ro": "Punctată",
+    "de": "Gepunktet"
+  },
+  "board.rough.0": {
+    "en": "Neat",
+    "fr": "Net",
+    "ro": "Îngrijit",
+    "de": "Sauber"
+  },
+  "board.rough.1": {
+    "en": "Hand-drawn",
+    "fr": "À main levée",
+    "ro": "Desenat de mână",
+    "de": "Handgezeichnet"
+  },
+  "board.rough.2": {
+    "en": "Scribbled",
+    "fr": "Griffonné",
+    "ro": "Mâzgălit",
+    "de": "Gekritzelt"
+  },
+  "board.edges.sharp": {
+    "en": "Sharp",
+    "fr": "Anguleux",
+    "ro": "Ascuțite",
+    "de": "Spitz"
+  },
+  "board.edges.round": {
+    "en": "Round",
+    "fr": "Arrondis",
+    "ro": "Rotunjite",
+    "de": "Rund"
+  },
+  "board.arrow.none": {
+    "en": "No arrowheads",
+    "fr": "Sans pointe",
+    "ro": "Fără vârf",
+    "de": "Ohne Spitze"
+  },
+  "board.arrow.end": {
+    "en": "Arrow at the end",
+    "fr": "Flèche à la fin",
+    "ro": "Săgeată la capăt",
+    "de": "Pfeil am Ende"
+  },
+  "board.arrow.both": {
+    "en": "Arrows at both ends",
+    "fr": "Flèches aux deux bouts",
+    "ro": "Săgeți la ambele capete",
+    "de": "Pfeile an beiden Enden"
+  },
+  "board.layer.back": {
+    "en": "Send to back",
+    "fr": "Mettre en arrière",
+    "ro": "Trimite în spate",
+    "de": "Nach hinten"
+  },
+  "board.layer.front": {
+    "en": "Bring to front",
+    "fr": "Mettre devant",
+    "ro": "Adu în față",
+    "de": "Nach vorne"
+  },
+  "board.votes.one": {
+    "en": "1 vote",
+    "fr": "1 vote",
+    "ro": "1 vot",
+    "de": "1 Stimme"
+  },
+  "board.votes.other": {
+    "en": "{{n}} votes",
+    "fr": "{{n}} votes",
+    "ro": "{{n}} voturi",
+    "de": "{{n}} Stimmen"
+  },
+  "board.style.close": {
+    "en": "Close",
+    "fr": "Fermer",
+    "ro": "Închide",
+    "de": "Schließen"
+  },
+  "board.style.shape": {
+    "en": "Shape",
+    "fr": "Forme",
+    "ro": "Formă",
+    "de": "Form"
+  },
+  "board.style.text": {
+    "en": "Text",
+    "fr": "Texte",
+    "ro": "Text",
+    "de": "Text"
+  },
+  "board.text.size": {
+    "en": "Text size {{n}}",
+    "fr": "Taille du texte {{n}}",
+    "ro": "Mărimea textului {{n}}",
+    "de": "Textgröße {{n}}"
+  },
+  "board.text.bold": {
+    "en": "Bold",
+    "fr": "Gras",
+    "ro": "Aldin",
+    "de": "Fett"
+  },
+  "board.text.italic": {
+    "en": "Italic",
+    "fr": "Italique",
+    "ro": "Cursiv",
+    "de": "Kursiv"
+  },
+  "board.align.left": {
+    "en": "Align left",
+    "fr": "Aligner à gauche",
+    "ro": "Aliniază la stânga",
+    "de": "Linksbündig"
+  },
+  "board.align.center": {
+    "en": "Centre",
+    "fr": "Centrer",
+    "ro": "Centrează",
+    "de": "Zentriert"
+  },
+  "board.align.right": {
+    "en": "Align right",
+    "fr": "Aligner à droite",
+    "ro": "Aliniază la dreapta",
+    "de": "Rechtsbündig"
+  },
+  "board.valign.top": {
+    "en": "Top",
+    "fr": "En haut",
+    "ro": "Sus",
+    "de": "Oben"
+  },
+  "board.valign.middle": {
+    "en": "Middle",
+    "fr": "Au milieu",
+    "ro": "La mijloc",
+    "de": "Mitte"
+  },
+  "board.valign.bottom": {
+    "en": "Bottom",
+    "fr": "En bas",
+    "ro": "Jos",
+    "de": "Unten"
+  },
+  "board.shape.circle": {
+    "en": "Circle",
+    "fr": "Cercle",
+    "ro": "Cerc",
+    "de": "Kreis"
+  },
+  "board.shape.star": {
+    "en": "Star",
+    "fr": "Étoile",
+    "ro": "Stea",
+    "de": "Stern"
+  },
+  "board.shape.callout": {
+    "en": "Speech bubble",
+    "fr": "Bulle",
+    "ro": "Bulă de dialog",
+    "de": "Sprechblase"
+  }
+}

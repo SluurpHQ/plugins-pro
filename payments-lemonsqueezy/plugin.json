@@ -1,0 +1,23 @@
+{
+  "name": "payments-lemonsqueezy",
+  "title": "Lemon Squeezy",
+  "version": "0.1.0",
+  "icon": "icon:card",
+  "description": "Lemon Squeezy for the payments plugin: a merchant of record, which charges the sales tax and pays it where it is due. Each payment is a checkout priced for it on the store's product, paid on Lemon Squeezy's own page; its webhook calls are signed, and refunds are followed.",
+  "pitch": "Take payments with Lemon Squeezy, a merchant of record that handles sales tax.",
+  "kind": "integration",
+  "category": "commerce",
+  "keywords": [
+    "lemon squeezy",
+    "lemonsqueezy",
+    "merchant of record",
+    "sales tax",
+    "vat"
+  ],
+  "license": "MIT",
+  "sluurp": ">=0.4.0",
+  "main": "server/lemonsqueezy.ts",
+  "deps": {
+    "payments": "^0.1.1"
+  }
+}

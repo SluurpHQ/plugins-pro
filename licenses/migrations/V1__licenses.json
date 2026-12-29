@@ -1,0 +1,34 @@
+{
+  "collections": [
+    {
+      "name": "_licenses_products",
+      "schema": [
+        { "name": "slug", "type": "text", "required": true },
+        { "name": "name", "type": "text", "required": true },
+        { "name": "prefix", "type": "text", "required": true },
+        { "name": "activation_prefix", "type": "text" },
+        { "name": "defaults", "type": "json" },
+        { "name": "active", "type": "bool" }
+      ],
+      "indexes": [{ "name": "by_slug", "fields": ["slug"], "unique": true }]
+    },
+    {
+      "name": "_licenses",
+      "schema": [
+        { "name": "product", "type": "text", "required": true },
+        { "name": "ref", "type": "text", "required": true },
+        { "name": "kind", "type": "text" },
+        { "name": "licensee", "type": "text" },
+        { "name": "email", "type": "text" },
+        { "name": "of", "type": "text" },
+        { "name": "bound", "type": "text" },
+        { "name": "host", "type": "text" },
+        { "name": "details", "type": "json" },
+        { "name": "key", "type": "text" },
+        { "name": "revoked", "type": "text" },
+        { "name": "revoked_why", "type": "text" }
+      ],
+      "indexes": [{ "name": "by_product", "fields": ["product"] }, { "name": "by_ref", "fields": ["ref"], "unique": true }, { "name": "by_of", "fields": ["of"] }, { "name": "by_key", "fields": ["key"] }]
+    }
+  ]
+}

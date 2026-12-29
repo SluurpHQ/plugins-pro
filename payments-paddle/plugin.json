@@ -1,0 +1,22 @@
+{
+  "name": "payments-paddle",
+  "title": "Paddle",
+  "version": "0.1.1",
+  "icon": "icon:card",
+  "description": "Paddle for the payments plugin: a merchant of record, which charges the sales tax and pays it where it is due. Its checkout opens on a page of this server's, its webhook calls are signed, and refunds and chargebacks are followed.",
+  "pitch": "Take payments with Paddle, a merchant of record that handles sales tax.",
+  "kind": "integration",
+  "category": "commerce",
+  "keywords": [
+    "paddle",
+    "merchant of record",
+    "sales tax",
+    "vat"
+  ],
+  "license": "MIT",
+  "sluurp": ">=0.4.0",
+  "main": "server/paddle.ts",
+  "deps": {
+    "payments": "^0.1.0"
+  }
+}

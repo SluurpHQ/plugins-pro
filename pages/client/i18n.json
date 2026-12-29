@@ -1,0 +1,1868 @@
+{
+  "locales": [
+    "en",
+    "fr",
+    "ro",
+    "de"
+  ],
+  "edit": {
+    "en": "edit",
+    "fr": "modifier",
+    "ro": "editează",
+    "de": "bearbeiten"
+  },
+  "pages.new": {
+    "en": "New page",
+    "fr": "Nouvelle page",
+    "ro": "Pagină nouă",
+    "de": "Neue Seite"
+  },
+  "pages.none": {
+    "en": "No pages yet.",
+    "fr": "Aucune page pour l'instant.",
+    "ro": "Încă nicio pagină.",
+    "de": "Noch keine Seiten."
+  },
+  "pages.gone": {
+    "en": "This page is gone, or not yours to see.",
+    "fr": "Cette page n'existe plus, ou ne vous est pas accessible.",
+    "ro": "Pagina nu mai există sau nu o poți vedea.",
+    "de": "Diese Seite gibt es nicht mehr, oder sie ist nicht für dich."
+  },
+  "pages.empty": {
+    "en": "No rows yet.",
+    "fr": "Aucune ligne pour l'instant.",
+    "ro": "Încă niciun rând.",
+    "de": "Noch keine Zeilen."
+  },
+  "pages.table": {
+    "en": "Table",
+    "fr": "Tableau",
+    "ro": "Tabel",
+    "de": "Tabelle"
+  },
+  "pages.board": {
+    "en": "Board",
+    "fr": "Tableau Kanban",
+    "ro": "Panou",
+    "de": "Board"
+  },
+  "pages.rows": {
+    "en": "{{n}} rows",
+    "fr": "{{n}} lignes",
+    "ro": "{{n}} rânduri",
+    "de": "{{n}} Zeilen"
+  },
+  "pages.new-row": {
+    "en": "New",
+    "fr": "Nouveau",
+    "ro": "Nou",
+    "de": "Neu"
+  },
+  "pages.untitled": {
+    "en": "Untitled",
+    "fr": "Sans titre",
+    "ro": "Fără titlu",
+    "de": "Ohne Titel"
+  },
+  "pages.no-value": {
+    "en": "No {{field}}",
+    "fr": "Sans {{field}}",
+    "ro": "Fără {{field}}",
+    "de": "Ohne {{field}}"
+  },
+  "pages.clear": {
+    "en": "Clear",
+    "fr": "Effacer",
+    "ro": "Golește",
+    "de": "Leeren"
+  },
+  "pages.row-actions": {
+    "en": "Row actions",
+    "fr": "Actions",
+    "ro": "Acțiuni",
+    "de": "Aktionen"
+  },
+  "pages.delete-row": {
+    "en": "Delete row",
+    "fr": "Supprimer la ligne",
+    "ro": "Șterge rândul",
+    "de": "Zeile löschen"
+  },
+  "pages.delete-row-confirm": {
+    "en": "Delete this row? This cannot be undone.",
+    "fr": "Supprimer cette ligne ? C'est définitif.",
+    "ro": "Ștergi rândul? Nu se poate anula.",
+    "de": "Diese Zeile löschen? Das lässt sich nicht rückgängig machen."
+  },
+  "pages.settings": {
+    "en": "Page settings",
+    "fr": "Paramètres de la page",
+    "ro": "Setările paginii",
+    "de": "Seiteneinstellungen"
+  },
+  "pages.icon": {
+    "en": "Icon",
+    "fr": "Icône",
+    "ro": "Pictogramă",
+    "de": "Symbol"
+  },
+  "pages.name": {
+    "en": "Name",
+    "fr": "Nom",
+    "ro": "Nume",
+    "de": "Name"
+  },
+  "pages.description": {
+    "en": "What it is for",
+    "fr": "À quoi elle sert",
+    "ro": "La ce folosește",
+    "de": "Wofür sie ist"
+  },
+  "pages.field-name": {
+    "en": "Column name",
+    "fr": "Nom de la colonne",
+    "ro": "Numele coloanei",
+    "de": "Spaltenname"
+  },
+  "pages.add-field": {
+    "en": "Add a column",
+    "fr": "Ajouter une colonne",
+    "ro": "Adaugă o coloană",
+    "de": "Spalte hinzufügen"
+  },
+  "pages.remove-field": {
+    "en": "Remove column",
+    "fr": "Retirer la colonne",
+    "ro": "Elimină coloana",
+    "de": "Spalte entfernen"
+  },
+  "pages.values": {
+    "en": "Choices",
+    "fr": "Choix",
+    "ro": "Opțiuni",
+    "de": "Auswahl"
+  },
+  "pages.values-placeholder": {
+    "en": "Type a choice, then Enter",
+    "fr": "Tapez un choix, puis Entrée",
+    "ro": "Scrie o opțiune, apoi Enter",
+    "de": "Auswahl eingeben, dann Enter"
+  },
+  "pages.default-title": {
+    "en": "Name",
+    "fr": "Nom",
+    "ro": "Nume",
+    "de": "Name"
+  },
+  "pages.type-text": {
+    "en": "Text",
+    "fr": "Texte",
+    "ro": "Text",
+    "de": "Text"
+  },
+  "pages.type-number": {
+    "en": "Number",
+    "fr": "Nombre",
+    "ro": "Număr",
+    "de": "Zahl"
+  },
+  "pages.type-bool": {
+    "en": "Checkbox",
+    "fr": "Case à cocher",
+    "ro": "Bifă",
+    "de": "Kontrollkästchen"
+  },
+  "pages.type-date": {
+    "en": "Date",
+    "fr": "Date",
+    "ro": "Dată",
+    "de": "Datum"
+  },
+  "pages.type-select": {
+    "en": "Choice",
+    "fr": "Choix",
+    "ro": "Opțiune",
+    "de": "Auswahl"
+  },
+  "pages.type-url": {
+    "en": "Link",
+    "fr": "Lien",
+    "ro": "Link",
+    "de": "Link"
+  },
+  "pages.type-email": {
+    "en": "Email",
+    "fr": "E-mail",
+    "ro": "E-mail",
+    "de": "E-Mail"
+  },
+  "pages.who-sees": {
+    "en": "Who sees it",
+    "fr": "Qui la voit",
+    "ro": "Cine o vede",
+    "de": "Wer sie sieht"
+  },
+  "pages.who-edits": {
+    "en": "Who changes it",
+    "fr": "Qui la modifie",
+    "ro": "Cine o modifică",
+    "de": "Wer sie ändert"
+  },
+  "pages.custom": {
+    "en": "As set up in Sluurp",
+    "fr": "Comme configuré dans Sluurp",
+    "ro": "Cum e setat în Sluurp",
+    "de": "Wie in Sluurp eingerichtet"
+  },
+  "pages.create": {
+    "en": "Create page",
+    "fr": "Créer la page",
+    "ro": "Creează pagina",
+    "de": "Seite erstellen"
+  },
+  "pages.save": {
+    "en": "Save",
+    "fr": "Enregistrer",
+    "ro": "Salvează",
+    "de": "Speichern"
+  },
+  "pages.delete": {
+    "en": "Delete page",
+    "fr": "Supprimer la page",
+    "ro": "Șterge pagina",
+    "de": "Seite löschen"
+  },
+  "pages.delete-confirm": {
+    "en": "Delete “{{name}}” and all its rows? This cannot be undone.",
+    "fr": "Supprimer « {{name}} » et toutes ses lignes ? C'est définitif.",
+    "ro": "Ștergi „{{name}}” cu toate rândurile? Nu se poate anula.",
+    "de": "„{{name}}“ mit allen Zeilen löschen? Das lässt sich nicht rückgängig machen."
+  },
+  "pages.search": {
+    "en": "Search pages",
+    "fr": "Rechercher dans les pages",
+    "ro": "Caută în pagini",
+    "de": "Seiten durchsuchen"
+  },
+  "pages.no-match": {
+    "en": "No rows match.",
+    "fr": "Aucune ligne ne correspond.",
+    "ro": "Niciun rând nu se potrivește.",
+    "de": "Keine passenden Zeilen."
+  },
+  "pages.columns": {
+    "en": "Columns",
+    "fr": "Colonnes",
+    "ro": "Coloane",
+    "de": "Spalten"
+  },
+  "pages.reset-view": {
+    "en": "Reset columns",
+    "fr": "Réinitialiser les colonnes",
+    "ro": "Resetează coloanele",
+    "de": "Spalten zurücksetzen"
+  },
+  "pages.sort-asc": {
+    "en": "Sort ascending",
+    "fr": "Tri croissant",
+    "ro": "Sortează crescător",
+    "de": "Aufsteigend sortieren"
+  },
+  "pages.sort-desc": {
+    "en": "Sort descending",
+    "fr": "Tri décroissant",
+    "ro": "Sortează descrescător",
+    "de": "Absteigend sortieren"
+  },
+  "pages.hide-column": {
+    "en": "Hide column",
+    "fr": "Masquer la colonne",
+    "ro": "Ascunde coloana",
+    "de": "Spalte ausblenden"
+  },
+  "pages.resize": {
+    "en": "Resize {{column}}",
+    "fr": "Redimensionner {{column}}",
+    "ro": "Redimensionează {{column}}",
+    "de": "{{column}} Breite ändern"
+  },
+  "pages.rows-of": {
+    "en": "{{n}} of {{total}} rows",
+    "fr": "{{n}} sur {{total}} lignes",
+    "ro": "{{n}} din {{total}} rânduri",
+    "de": "{{n}} von {{total}} Zeilen"
+  },
+  "pages.type-person": {
+    "en": "Person",
+    "fr": "Personne",
+    "ro": "Persoană",
+    "de": "Person"
+  },
+  "pages.who-chosen": {
+    "en": "Who can be chosen",
+    "fr": "Qui peut être choisi",
+    "ro": "Cine poate fi ales",
+    "de": "Wer gewählt werden kann"
+  },
+  "pages.find-person": {
+    "en": "Find a colleague",
+    "fr": "Trouver un collègue",
+    "ro": "Găsește un coleg",
+    "de": "Kollegen finden"
+  },
+  "pages.edit-columns": {
+    "en": "Edit columns",
+    "fr": "Modifier les colonnes",
+    "ro": "Editează coloanele",
+    "de": "Spalten bearbeiten"
+  },
+  "pages.topic-none": {
+    "en": "No page has this topic any more.",
+    "fr": "Aucune page n'a plus ce sujet.",
+    "ro": "Nicio pagină nu mai are acest subiect.",
+    "de": "Keine Seite hat dieses Thema mehr."
+  },
+  "pages.contents-empty": {
+    "en": "Link pages below with [[their name]]: each becomes a chapter, in the order it is linked.",
+    "fr": "Liez des pages plus bas avec [[leur nom]] : chacune devient un chapitre, dans l'ordre des liens.",
+    "ro": "Leagă pagini mai jos cu [[numele lor]]: fiecare devine un capitol, în ordinea legăturilor.",
+    "de": "Verlinken Sie unten Seiten mit [[ihrem Namen]]: Jede wird ein Kapitel, in der Reihenfolge der Links."
+  },
+  "pages.chapter-of": {
+    "en": "Chapter {{n}} of {{book}}",
+    "fr": "Chapitre {{n}} de {{book}}",
+    "ro": "Capitolul {{n}} din {{book}}",
+    "de": "Kapitel {{n}} von {{book}}"
+  },
+  "pages.previous": {
+    "en": "Previous",
+    "fr": "Précédent",
+    "ro": "Anterior",
+    "de": "Zurück"
+  },
+  "pages.next": {
+    "en": "Next",
+    "fr": "Suivant",
+    "ro": "Următor",
+    "de": "Weiter"
+  },
+  "pages.graph": {
+    "en": "Graph",
+    "fr": "Graphe",
+    "ro": "Graf",
+    "de": "Graph"
+  },
+  "pages.graph-empty": {
+    "en": "No links between pages yet. Write [[a page's name]] in another to join them.",
+    "fr": "Aucun lien entre les pages. Écrivez [[le nom d'une page]] dans une autre pour les relier.",
+    "ro": "Nicio legătură între pagini încă. Scrie [[numele unei pagini]] în alta ca să le legi.",
+    "de": "Noch keine Links zwischen Seiten. Schreiben Sie [[den Namen einer Seite]] in eine andere, um sie zu verbinden."
+  },
+  "pages.access": {
+    "en": "Access",
+    "fr": "Accès",
+    "ro": "Acces",
+    "de": "Zugriff"
+  },
+  "pages.share": {
+    "en": "Share a read-only link",
+    "fr": "Partager un lien en lecture seule",
+    "ro": "Distribuie un link doar pentru citire",
+    "de": "Link zum Lesen teilen"
+  },
+  "pages.share-make": {
+    "en": "Create link",
+    "fr": "Créer le lien",
+    "ro": "Creează link",
+    "de": "Link erstellen"
+  },
+  "pages.share-copy": {
+    "en": "Copy link",
+    "fr": "Copier le lien",
+    "ro": "Copiază linkul",
+    "de": "Link kopieren"
+  },
+  "pages.share-stop": {
+    "en": "Stop sharing",
+    "fr": "Arrêter le partage",
+    "ro": "Oprește distribuirea",
+    "de": "Teilen beenden"
+  },
+  "pages.share-gone": {
+    "en": "This link does not open a page any more.",
+    "fr": "Ce lien n'ouvre plus de page.",
+    "ro": "Acest link nu mai deschide nicio pagină.",
+    "de": "Dieser Link öffnet keine Seite mehr."
+  },
+  "pages.export-pdf": {
+    "en": "Export as PDF",
+    "fr": "Exporter en PDF",
+    "ro": "Exportă ca PDF",
+    "de": "Als PDF exportieren"
+  },
+  "pages.menu": {
+    "en": "Page menu",
+    "fr": "Menu de la page",
+    "ro": "Meniul paginii",
+    "de": "Seitenmenü"
+  },
+  "pages.font-default": {
+    "en": "Sans",
+    "fr": "Sans",
+    "ro": "Sans",
+    "de": "Sans"
+  },
+  "pages.font-serif": {
+    "en": "Serif",
+    "fr": "Serif",
+    "ro": "Serif",
+    "de": "Serif"
+  },
+  "pages.font-mono": {
+    "en": "Mono",
+    "fr": "Mono",
+    "ro": "Mono",
+    "de": "Mono"
+  },
+  "pages.highlight-remove": {
+    "en": "Remove highlight",
+    "fr": "Retirer le surlignage",
+    "ro": "Elimină evidențierea",
+    "de": "Markierung entfernen"
+  },
+  "pages.highlights-show": {
+    "en": "Show highlights",
+    "fr": "Afficher les surlignages",
+    "ro": "Arată evidențierile",
+    "de": "Markierungen zeigen"
+  },
+  "pages.note-replies": {
+    "en": "{n} replies",
+    "fr": "{n} réponses",
+    "ro": "{n} răspunsuri",
+    "de": "{n} Antworten"
+  },
+  "pages.highlight-none": {
+    "en": "No colour",
+    "fr": "Aucune couleur",
+    "ro": "Fără culoare",
+    "de": "Keine Farbe"
+  },
+  "pages.reading-margins": {
+    "en": "Margins",
+    "fr": "Marges",
+    "ro": "Margini",
+    "de": "Ränder"
+  },
+  "pages.palette-pill-author": {
+    "en": "The author's colours",
+    "fr": "Les couleurs de l'auteur",
+    "ro": "Culorile autorului",
+    "de": "Die Farben des Autors"
+  },
+  "pages.colours": {
+    "en": "Colours",
+    "fr": "Couleurs",
+    "ro": "Culori",
+    "de": "Farben"
+  },
+  "pages.small-text": {
+    "en": "Small text",
+    "fr": "Petit texte",
+    "ro": "Text mic",
+    "de": "Kleiner Text"
+  },
+  "pages.full-width": {
+    "en": "Full width",
+    "fr": "Pleine largeur",
+    "ro": "Lățime completă",
+    "de": "Volle Breite"
+  },
+  "pages.timeline": {
+    "en": "Timeline",
+    "fr": "Chronologie",
+    "ro": "Cronologie",
+    "de": "Zeitleiste"
+  },
+  "pages.today": {
+    "en": "Today",
+    "fr": "Aujourd'hui",
+    "ro": "Azi",
+    "de": "Heute"
+  },
+  "pages.earlier": {
+    "en": "Earlier",
+    "fr": "Plus tôt",
+    "ro": "Mai devreme",
+    "de": "Früher"
+  },
+  "pages.later": {
+    "en": "Later",
+    "fr": "Plus tard",
+    "ro": "Mai târziu",
+    "de": "Später"
+  },
+  "pages.view-new": {
+    "en": "New view",
+    "fr": "Nouvelle vue",
+    "ro": "Vizualizare nouă",
+    "de": "Neue Ansicht"
+  },
+  "pages.view-name": {
+    "en": "View name",
+    "fr": "Nom de la vue",
+    "ro": "Numele vizualizării",
+    "de": "Name der Ansicht"
+  },
+  "pages.view-actions": {
+    "en": "View actions",
+    "fr": "Actions de la vue",
+    "ro": "Acțiuni",
+    "de": "Ansichtsaktionen"
+  },
+  "pages.view-rename": {
+    "en": "Rename",
+    "fr": "Renommer",
+    "ro": "Redenumește",
+    "de": "Umbenennen"
+  },
+  "pages.view-duplicate": {
+    "en": "Duplicate view",
+    "fr": "Dupliquer la vue",
+    "ro": "Duplică vizualizarea",
+    "de": "Ansicht duplizieren"
+  },
+  "pages.view-delete": {
+    "en": "Delete view",
+    "fr": "Supprimer la vue",
+    "ro": "Șterge vizualizarea",
+    "de": "Ansicht löschen"
+  },
+  "pages.view-copy": {
+    "en": "(copy)",
+    "fr": "(copie)",
+    "ro": "(copie)",
+    "de": "(Kopie)"
+  },
+  "pages.column-title": {
+    "en": "Column name",
+    "fr": "Nom de la colonne",
+    "ro": "Numele coloanei",
+    "de": "Spaltenname"
+  },
+  "pages.column-icon": {
+    "en": "Column icon",
+    "fr": "Icône de la colonne",
+    "ro": "Pictograma coloanei",
+    "de": "Spaltensymbol"
+  },
+  "pages.column-icon-remove": {
+    "en": "Remove icon",
+    "fr": "Retirer l’icône",
+    "ro": "Elimină pictograma",
+    "de": "Symbol entfernen"
+  },
+  "pages.edit-column": {
+    "en": "Edit columns",
+    "fr": "Modifier les colonnes",
+    "ro": "Editează coloanele",
+    "de": "Spalten bearbeiten"
+  },
+  "pages.duplicate-column": {
+    "en": "Duplicate column",
+    "fr": "Dupliquer la colonne",
+    "ro": "Duplică coloana",
+    "de": "Spalte duplizieren"
+  },
+  "pages.delete-table": {
+    "en": "Delete table",
+    "fr": "Supprimer le tableau",
+    "ro": "Șterge tabelul",
+    "de": "Tabelle löschen"
+  },
+  "pages.delete-table-confirm": {
+    "en": "The table and every row in it go for good. Taking it off the page instead leaves the rows where they are.",
+    "fr": "Le tableau et toutes ses lignes disparaissent définitivement. Le retirer de la page laisse les lignes en place.",
+    "ro": "Tabelul și toate rândurile lui dispar definitiv. Dacă îl scoți doar din pagină, rândurile rămân la locul lor.",
+    "de": "Die Tabelle und alle ihre Zeilen sind endgültig weg. Wer sie nur von der Seite nimmt, behält die Zeilen."
+  },
+  "pages.delete-column": {
+    "en": "Delete column",
+    "fr": "Supprimer la colonne",
+    "ro": "Șterge coloana",
+    "de": "Spalte löschen"
+  },
+  "pages.delete-column-confirm": {
+    "en": "{{column}} and what every row says in it will be gone.",
+    "fr": "{{column}} et ce que chaque ligne y contient disparaîtront.",
+    "ro": "{{column}} și ce scrie în ea pe fiecare rând vor dispărea.",
+    "de": "{{column}} und was jede Zeile darin enthält, sind dann weg."
+  },
+  "pages.history": {
+    "en": "History",
+    "fr": "Historique",
+    "ro": "Istoric",
+    "de": "Verlauf"
+  },
+  "pages.created": {
+    "en": "Created",
+    "fr": "Créée",
+    "ro": "Creată",
+    "de": "Erstellt"
+  },
+  "pages.updated": {
+    "en": "Updated {{when}}",
+    "fr": "Mise à jour le {{when}}",
+    "ro": "Actualizată {{when}}",
+    "de": "Aktualisiert am {{when}}"
+  },
+  "pages.authors": {
+    "en": "Authors",
+    "fr": "Auteurs",
+    "ro": "Autori",
+    "de": "Autoren"
+  },
+  "pages.by": {
+    "en": "by",
+    "fr": "par",
+    "ro": "de",
+    "de": "von"
+  },
+  "pages.people": {
+    "en": "People",
+    "fr": "Personnes",
+    "ro": "Persoane",
+    "de": "Personen"
+  },
+  "pages.role-view": {
+    "en": "Can view",
+    "fr": "Peut voir",
+    "ro": "Poate vedea",
+    "de": "Kann ansehen"
+  },
+  "pages.role-edit": {
+    "en": "Can edit",
+    "fr": "Peut modifier",
+    "ro": "Poate edita",
+    "de": "Kann bearbeiten"
+  },
+  "pages.remove-person": {
+    "en": "Remove",
+    "fr": "Retirer",
+    "ro": "Elimină",
+    "de": "Entfernen"
+  },
+  "pages.add-person": {
+    "en": "Add a person…",
+    "fr": "Ajouter une personne…",
+    "ro": "Adaugă o persoană…",
+    "de": "Person hinzufügen…"
+  },
+  "pages.spellcheck": {
+    "en": "Check spelling",
+    "fr": "Vérifier l'orthographe",
+    "ro": "Verificare ortografică",
+    "de": "Rechtschreibprüfung"
+  },
+  "pages.show-cover": {
+    "en": "Show cover",
+    "fr": "Afficher la couverture",
+    "ro": "Afișează coperta",
+    "de": "Titelbild anzeigen"
+  },
+  "pages.pay": {
+    "en": "Pay {{price}}",
+    "fr": "Payer {{price}}",
+    "ro": "Plătește {{price}}",
+    "de": "{{price}} zahlen"
+  },
+  "pages.pay-for": {
+    "en": "Pay {{price}} for {{what}}",
+    "fr": "Payer {{price}} pour {{what}}",
+    "ro": "Plătește {{price}} pentru {{what}}",
+    "de": "{{price}} für {{what}} zahlen"
+  },
+  "pages.paid-online": {
+    "en": "Paid online…",
+    "fr": "Payé en ligne…",
+    "ro": "Plătit online…",
+    "de": "Online bezahlt…"
+  },
+  "pages.paid-online-change": {
+    "en": "Price and payee…",
+    "fr": "Prix et bénéficiaire…",
+    "ro": "Preț și beneficiar…",
+    "de": "Preis und Empfänger…"
+  },
+  "pages.paid-online-about": {
+    "en": "Whoever may read a row pays to tick {{column}}: until then it shows a Pay button. The box is ticked by itself once the payment is confirmed.",
+    "fr": "Quiconque peut lire une ligne paie pour cocher {{column}} : d'ici là, un bouton Payer s'affiche. La case se coche d'elle-même une fois le paiement confirmé.",
+    "ro": "Oricine poate citi un rând plătește pentru a bifa {{column}}: până atunci apare un buton Plătește. Căsuța se bifează singură după confirmarea plății.",
+    "de": "Wer eine Zeile lesen darf, zahlt, um {{column}} anzuhaken: bis dahin steht dort ein Zahlen-Knopf. Das Häkchen setzt sich selbst, sobald die Zahlung bestätigt ist."
+  },
+  "pages.paid-online-stop": {
+    "en": "Not online any more",
+    "fr": "Plus en ligne",
+    "ro": "Nu mai e online",
+    "de": "Nicht mehr online"
+  },
+  "pages.paid-to": {
+    "en": "Paid to",
+    "fr": "Payé à",
+    "ro": "Plătit către",
+    "de": "Bezahlt an"
+  },
+  "pages.price": {
+    "en": "Price",
+    "fr": "Prix",
+    "ro": "Preț",
+    "de": "Preis"
+  },
+  "pages.no-payees": {
+    "en": "Nobody takes payments online yet: set up a payee in billing, or in the dashboard's Payments.",
+    "fr": "Personne n'accepte encore les paiements en ligne : configurez un bénéficiaire dans la facturation ou dans Paiements du tableau de bord.",
+    "ro": "Nimeni nu acceptă încă plăți online: configurați un beneficiar în facturare sau în Plăți din panou.",
+    "de": "Noch nimmt niemand Online-Zahlungen an: Richten Sie einen Empfänger in der Abrechnung oder unter Zahlungen im Dashboard ein."
+  },
+  "pages.paid-thanks": {
+    "en": "Paid — thank you.",
+    "fr": "Payé — merci.",
+    "ro": "Plătit — mulțumim.",
+    "de": "Bezahlt — danke."
+  },
+  "pages.not-paid": {
+    "en": "The payment did not go through.",
+    "fr": "Le paiement n'a pas abouti.",
+    "ro": "Plata nu a reușit.",
+    "de": "Die Zahlung ist nicht durchgegangen."
+  },
+  "pages.paid-pending": {
+    "en": "The payment is still being confirmed.",
+    "fr": "Le paiement est encore en cours de confirmation.",
+    "ro": "Plata este încă în curs de confirmare.",
+    "de": "Die Zahlung wird noch bestätigt."
+  },
+  "pages.paid-online-title": {
+    "en": "Paid online",
+    "fr": "Payé en ligne",
+    "ro": "Plătit online",
+    "de": "Online bezahlt"
+  },
+  "pages.all": {
+    "en": "All pages",
+    "fr": "Toutes les pages",
+    "ro": "Toate paginile",
+    "de": "Alle Seiten"
+  },
+  "pages.mine": {
+    "en": "Pages I own",
+    "fr": "Mes pages",
+    "ro": "Paginile mele",
+    "de": "Meine Seiten"
+  },
+  "pages.none-mine": {
+    "en": "You have not made a page yet.",
+    "fr": "Vous n'avez pas encore créé de page.",
+    "ro": "Nu ați creat încă nicio pagină.",
+    "de": "Sie haben noch keine Seite erstellt."
+  },
+  "pages.no-results": {
+    "en": "No page has that.",
+    "fr": "Aucune page ne contient cela.",
+    "ro": "Nicio pagină nu conține asta.",
+    "de": "Keine Seite enthält das."
+  },
+  "pages.fold": {
+    "en": "Fold the pages under it",
+    "fr": "Replier les pages en dessous",
+    "ro": "Strânge paginile de dedesubt",
+    "de": "Unterseiten einklappen"
+  },
+  "pages.unfold": {
+    "en": "Show the pages under it",
+    "fr": "Afficher les pages en dessous",
+    "ro": "Arată paginile de dedesubt",
+    "de": "Unterseiten zeigen"
+  },
+  "pages.history-about": {
+    "en": "What the page said before each run of changes. Its tables' rows are not in it.",
+    "fr": "Ce que disait la page avant chaque série de modifications. Les lignes de ses tableaux n'y sont pas.",
+    "ro": "Ce spunea pagina înainte de fiecare serie de modificări. Rândurile tabelelor nu sunt incluse.",
+    "de": "Was die Seite vor jeder Reihe von Änderungen enthielt. Die Zeilen ihrer Tabellen gehören nicht dazu."
+  },
+  "pages.history-none": {
+    "en": "No changes yet: a version is kept the first time the page's words change.",
+    "fr": "Aucune modification pour l'instant : une version est gardée dès que le texte de la page change.",
+    "ro": "Nicio modificare încă: o versiune se păstrează prima dată când textul paginii se schimbă.",
+    "de": "Noch keine Änderungen: Eine Version wird gespeichert, sobald sich der Text der Seite ändert."
+  },
+  "pages.history-by": {
+    "en": "before {{who}}'s changes · {{words}} words",
+    "fr": "avant les modifications de {{who}} · {{words}} mots",
+    "ro": "înainte de modificările lui {{who}} · {{words}} cuvinte",
+    "de": "vor den Änderungen von {{who}} · {{words}} Wörter"
+  },
+  "pages.history-empty": {
+    "en": "The page was empty.",
+    "fr": "La page était vide.",
+    "ro": "Pagina era goală.",
+    "de": "Die Seite war leer."
+  },
+  "pages.history-restore": {
+    "en": "Bring this back",
+    "fr": "Rétablir cette version",
+    "ro": "Readu această versiune",
+    "de": "Diese Version wiederherstellen"
+  },
+  "pages.history-restored": {
+    "en": "Brought back. What it said before is in its history.",
+    "fr": "Rétablie. Le texte précédent est dans l'historique.",
+    "ro": "Readusă. Textul de dinainte e în istoric.",
+    "de": "Wiederhergestellt. Der vorherige Text ist im Verlauf."
+  },
+  "pages.pick-group": {
+    "en": "Pick a group",
+    "fr": "Choisir un groupe",
+    "ro": "Alegeți un grup",
+    "de": "Gruppe wählen"
+  },
+  "blocks.assist-kept": {
+    "en": "Kept. What it said before is in the page's history.",
+    "fr": "Conservé. Le texte précédent est dans l'historique de la page.",
+    "ro": "Păstrat. Textul de dinainte e în istoricul paginii.",
+    "de": "Übernommen. Der vorherige Text ist im Verlauf der Seite."
+  },
+  "pages.agent": {
+    "en": "Ask the agent",
+    "fr": "Demander à l'agent",
+    "ro": "Întreabă agentul",
+    "de": "Den Agenten fragen"
+  },
+  "pages.agent-about": {
+    "en": "It reads the wiki and proposes changes: words for a page, new pages, rows. You keep what you want; nothing changes until you apply it, and Undo takes it all back.",
+    "fr": "Il lit le wiki et propose des modifications : du texte, de nouvelles pages, des lignes. Vous gardez ce que vous voulez ; rien ne change avant d'appliquer, et Annuler revient en arrière.",
+    "ro": "Citește wiki-ul și propune modificări: text, pagini noi, rânduri. Păstrați ce doriți; nimic nu se schimbă până nu aplicați, iar Anulează readuce totul.",
+    "de": "Er liest das Wiki und schlägt Änderungen vor: Text, neue Seiten, Zeilen. Sie behalten, was Sie möchten; nichts ändert sich vor dem Anwenden, und Rückgängig nimmt alles zurück."
+  },
+  "pages.agent-working": {
+    "en": "Reading the wiki and writing. A long piece can take a minute or two.",
+    "fr": "Lecture du wiki et rédaction. Un long texte peut prendre une minute ou deux.",
+    "ro": "Citește wiki-ul și scrie. Un text lung poate dura un minut sau două.",
+    "de": "Liest das Wiki und schreibt. Ein langer Text kann ein, zwei Minuten dauern."
+  },
+  "pages.agent-steps": {
+    "en": "{{n}} steps",
+    "fr": "{{n}} étapes",
+    "ro": "{{n}} pași",
+    "de": "{{n}} Schritte"
+  },
+  "pages.agent-replace": {
+    "en": "New words for {{page}}",
+    "fr": "Nouveau texte pour {{page}}",
+    "ro": "Text nou pentru {{page}}",
+    "de": "Neuer Text für {{page}}"
+  },
+  "pages.agent-append": {
+    "en": "More for {{page}}",
+    "fr": "Ajout à {{page}}",
+    "ro": "Adăugare la {{page}}",
+    "de": "Ergänzung zu {{page}}"
+  },
+  "pages.agent-rows": {
+    "en": "{{n}} rows for {{page}}",
+    "fr": "{{n}} lignes pour {{page}}",
+    "ro": "{{n}} rânduri pentru {{page}}",
+    "de": "{{n}} Zeilen für {{page}}"
+  },
+  "pages.agent-more": {
+    "en": "Show {{n}} more",
+    "fr": "Afficher {{n}} de plus",
+    "ro": "Arată încă {{n}}",
+    "de": "{{n}} weitere zeigen"
+  },
+  "pages.agent-less": {
+    "en": "Show less",
+    "fr": "Afficher moins",
+    "ro": "Arată mai puțin",
+    "de": "Weniger zeigen"
+  },
+  "pages.agent-nothing": {
+    "en": "It proposed nothing.",
+    "fr": "Il n'a rien proposé.",
+    "ro": "Nu a propus nimic.",
+    "de": "Er hat nichts vorgeschlagen."
+  },
+  "pages.agent-apply": {
+    "en": "Apply {{n}}",
+    "fr": "Appliquer {{n}}",
+    "ro": "Aplică {{n}}",
+    "de": "{{n}} anwenden"
+  },
+  "pages.agent-applied": {
+    "en": "Applied {{n}}. Undo takes them all back.",
+    "fr": "{{n}} appliquées. Annuler les retire toutes.",
+    "ro": "{{n}} aplicate. Anulează le retrage pe toate.",
+    "de": "{{n}} angewendet. Rückgängig nimmt alle zurück."
+  },
+  "pages.agent-title": {
+    "en": "Agent",
+    "fr": "Agent",
+    "ro": "Agent",
+    "de": "Agent"
+  },
+  "pages.agent-placeholder-short": {
+    "en": "Ask the agent…",
+    "fr": "Demander à l'agent…",
+    "ro": "Întreabă agentul…",
+    "de": "Den Agenten fragen…"
+  },
+  "pages.agent-send": {
+    "en": "Send",
+    "fr": "Envoyer",
+    "ro": "Trimite",
+    "de": "Senden"
+  },
+  "pages.agent-open": {
+    "en": "Open ({{n}})",
+    "fr": "Ouvrir ({{n}})",
+    "ro": "Deschide ({{n}})",
+    "de": "Öffnen ({{n}})"
+  },
+  "pages.agent-close": {
+    "en": "Close the agent",
+    "fr": "Fermer l'agent",
+    "ro": "Închide agentul",
+    "de": "Agent schließen"
+  },
+  "pages.agent-thinking": {
+    "en": "Thinking…",
+    "fr": "Réflexion…",
+    "ro": "Se gândește…",
+    "de": "Denkt nach…"
+  },
+  "pages.agent-undo": {
+    "en": "Undo",
+    "fr": "Annuler",
+    "ro": "Anulează",
+    "de": "Rückgängig"
+  },
+  "pages.agent-applied-short": {
+    "en": "Applied {{n}}.",
+    "fr": "{{n}} appliquées.",
+    "ro": "{{n}} aplicate.",
+    "de": "{{n}} angewendet."
+  },
+  "pages.agent-table": {
+    "en": "A table on {{page}}: {{columns}}",
+    "fr": "Un tableau sur {{page}} : {{columns}}",
+    "ro": "Un tabel pe {{page}}: {{columns}}",
+    "de": "Eine Tabelle auf {{page}}: {{columns}}"
+  },
+  "pages.agent-row-changes": {
+    "en": "Rows of {{page}}: {{changed}} changed, {{removed}} removed",
+    "fr": "Lignes de {{page}} : {{changed}} modifiées, {{removed}} supprimées",
+    "ro": "Rânduri din {{page}}: {{changed}} modificate, {{removed}} șterse",
+    "de": "Zeilen von {{page}}: {{changed}} geändert, {{removed}} entfernt"
+  },
+  "pages.notes": {
+    "en": "Comments",
+    "fr": "Commentaires",
+    "ro": "Comentarii",
+    "de": "Kommentare"
+  },
+  "pages.notes-none": {
+    "en": "No comments on this paragraph yet.",
+    "fr": "Pas encore de commentaires sur ce paragraphe.",
+    "ro": "Încă niciun comentariu la acest paragraf.",
+    "de": "Noch keine Kommentare zu diesem Absatz."
+  },
+  "pages.note-ai": {
+    "en": "AI",
+    "fr": "IA",
+    "ro": "IA",
+    "de": "KI"
+  },
+  "pages.note-reply": {
+    "en": "Reply",
+    "fr": "Répondre",
+    "ro": "Răspunde",
+    "de": "Antworten"
+  },
+  "pages.note-delete": {
+    "en": "Delete",
+    "fr": "Supprimer",
+    "ro": "Șterge",
+    "de": "Löschen"
+  },
+  "pages.note-kept": {
+    "en": "Kept as your note on this paragraph.",
+    "fr": "Gardée comme votre note sur ce paragraphe.",
+    "ro": "Păstrată ca nota dvs. la acest paragraf.",
+    "de": "Als Ihre Notiz zu diesem Absatz behalten."
+  },
+  "pages.note-posted": {
+    "en": "Posted.",
+    "fr": "Publié.",
+    "ro": "Publicat.",
+    "de": "Gesendet."
+  },
+  "pages.export-pdf-notes": {
+    "en": "Export as PDF with notes",
+    "fr": "Exporter en PDF avec les notes",
+    "ro": "Exportă PDF cu note",
+    "de": "Als PDF mit Notizen exportieren"
+  },
+  "pages.notes-none-page": {
+    "en": "No comments on this page yet.",
+    "fr": "Pas encore de commentaires sur cette page.",
+    "ro": "Încă niciun comentariu pe această pagină.",
+    "de": "Noch keine Kommentare auf dieser Seite."
+  },
+  "pages.agent-you": {
+    "en": "You",
+    "fr": "Vous",
+    "ro": "Dvs.",
+    "de": "Sie"
+  },
+  "pages.agent-undone": {
+    "en": "undone",
+    "fr": "annulé",
+    "ro": "anulat",
+    "de": "rückgängig gemacht"
+  },
+  "pages.notes-new": {
+    "en": "New notes",
+    "fr": "Nouvelles notes",
+    "ro": "Note noi",
+    "de": "Neue Notizen"
+  },
+  "pages.notes-unread": {
+    "en": "Not yet seen",
+    "fr": "Pas encore vue",
+    "ro": "Încă nevăzută",
+    "de": "Noch nicht gesehen"
+  },
+  "pages.notes-answered": {
+    "en": "{{who}} answered you on {{page}}",
+    "fr": "{{who}} vous a répondu sur {{page}}",
+    "ro": "{{who}} v-a răspuns pe {{page}}",
+    "de": "{{who}} hat Ihnen auf {{page}} geantwortet"
+  },
+  "pages.notes-on": {
+    "en": "{{who}} on {{page}}",
+    "fr": "{{who}} sur {{page}}",
+    "ro": "{{who}} pe {{page}}",
+    "de": "{{who}} auf {{page}}"
+  },
+  "pages.publish": {
+    "en": "Publish",
+    "fr": "Publier",
+    "ro": "Publică",
+    "de": "Veröffentlichen"
+  },
+  "pages.publish-menu": {
+    "en": "Publish…",
+    "fr": "Publier…",
+    "ro": "Publică…",
+    "de": "Veröffentlichen…"
+  },
+  "pages.publish-title": {
+    "en": "Publish changes",
+    "fr": "Publier les modifications",
+    "ro": "Publică modificările",
+    "de": "Änderungen veröffentlichen"
+  },
+  "pages.publish-about": {
+    "en": "Readers see the page as you publish it now. Those who follow it will see it marked as new.",
+    "fr": "Les lecteurs verront la page telle que vous la publiez maintenant. Ceux qui la suivent la verront marquée comme nouvelle.",
+    "ro": "Cititorii vor vedea pagina așa cum o publicați acum. Cei care o urmăresc o vor vedea marcată ca nouă.",
+    "de": "Die Lesenden sehen die Seite, wie Sie sie jetzt veröffentlichen. Wer ihr folgt, sieht sie als neu markiert."
+  },
+  "pages.publish-first": {
+    "en": "From now on, readers see the page as last published, and your edits wait in a draft until you publish again.",
+    "fr": "Désormais, les lecteurs voient la page telle que publiée, et vos modifications attendent dans un brouillon jusqu'à la prochaine publication.",
+    "ro": "De acum, cititorii văd pagina așa cum a fost publicată ultima dată, iar modificările dvs. așteaptă într-o ciornă până la următoarea publicare.",
+    "de": "Ab jetzt sehen Lesende die Seite in der zuletzt veröffentlichten Fassung, und Ihre Änderungen warten in einem Entwurf bis zur nächsten Veröffentlichung."
+  },
+  "pages.changelog": {
+    "en": "What changed",
+    "fr": "Ce qui a changé",
+    "ro": "Ce s-a schimbat",
+    "de": "Was sich geändert hat"
+  },
+  "pages.changelog-placeholder": {
+    "en": "e.g. New section on fractions; fixed the answers in the quiz",
+    "fr": "p. ex. Nouvelle section sur les fractions ; réponses du quiz corrigées",
+    "ro": "ex. Secțiune nouă despre fracții; răspunsurile testului corectate",
+    "de": "z. B. Neuer Abschnitt über Brüche; Lösungen im Quiz korrigiert"
+  },
+  "pages.published-done": {
+    "en": "Published.",
+    "fr": "Publié.",
+    "ro": "Publicat.",
+    "de": "Veröffentlicht."
+  },
+  "pages.draft-waiting": {
+    "en": "Changes not published yet — readers still see the last published version.",
+    "fr": "Modifications pas encore publiées — les lecteurs voient toujours la dernière version publiée.",
+    "ro": "Modificări încă nepublicate — cititorii văd încă ultima versiune publicată.",
+    "de": "Änderungen noch nicht veröffentlicht — Lesende sehen noch die zuletzt veröffentlichte Fassung."
+  },
+  "pages.changes": {
+    "en": "Changes",
+    "fr": "Modifications",
+    "ro": "Modificări",
+    "de": "Änderungen"
+  },
+  "pages.changes-about": {
+    "en": "Each time the page was published, and what changed.",
+    "fr": "Chaque publication de la page, et ce qui a changé.",
+    "ro": "Fiecare publicare a paginii și ce s-a schimbat.",
+    "de": "Jede Veröffentlichung der Seite, und was sich geändert hat."
+  },
+  "pages.changes-none": {
+    "en": "Not published yet.",
+    "fr": "Pas encore publiée.",
+    "ro": "Încă nepublicată.",
+    "de": "Noch nicht veröffentlicht."
+  },
+  "pages.changes-current": {
+    "en": "current",
+    "fr": "actuelle",
+    "ro": "actuală",
+    "de": "aktuell"
+  },
+  "pages.changes-restore": {
+    "en": "Bring back as draft",
+    "fr": "Reprendre comme brouillon",
+    "ro": "Readu ca ciornă",
+    "de": "Als Entwurf zurückholen"
+  },
+  "pages.changes-restored": {
+    "en": "Brought back into the draft. Publish it when it is ready.",
+    "fr": "Repris dans le brouillon. Publiez-le quand il est prêt.",
+    "ro": "Readusă în ciornă. Publicați-o când e gata.",
+    "de": "In den Entwurf zurückgeholt. Veröffentlichen Sie ihn, wenn er fertig ist."
+  },
+  "pages.changes-see": {
+    "en": "See changes",
+    "fr": "Voir les modifications",
+    "ro": "Vezi modificările",
+    "de": "Änderungen ansehen"
+  },
+  "pages.unread": {
+    "en": "Updated since you last looked",
+    "fr": "Mise à jour depuis votre dernière visite",
+    "ro": "Actualizată de la ultima vizită",
+    "de": "Seit Ihrem letzten Besuch aktualisiert"
+  },
+  "pages.changed-edited": {
+    "en": "Edited {{when}}",
+    "fr": "Modifiée {{when}}",
+    "ro": "Modificată {{when}}",
+    "de": "Bearbeitet {{when}}"
+  },
+  "pages.changed-published": {
+    "en": "Published {{when}}",
+    "fr": "Publiée {{when}}",
+    "ro": "Publicată {{when}}",
+    "de": "Veröffentlicht {{when}}"
+  },
+  "pages.diff-what": {
+    "en": "What changed",
+    "fr": "Ce qui a changé",
+    "ro": "Ce s-a schimbat",
+    "de": "Was sich geändert hat"
+  },
+  "pages.diff-page": {
+    "en": "The page",
+    "fr": "La page",
+    "ro": "Pagina",
+    "de": "Die Seite"
+  },
+  "pages.diff-since": {
+    "en": "Changed since",
+    "fr": "Changé depuis",
+    "ro": "Schimbat de atunci",
+    "de": "Seitdem geändert"
+  },
+  "pages.diff-unchanged": {
+    "en": "… {{n}} paragraphs unchanged",
+    "fr": "… {{n}} paragraphes inchangés",
+    "ro": "… {{n}} paragrafe neschimbate",
+    "de": "… {{n}} Absätze unverändert"
+  },
+  "pages.diff-none": {
+    "en": "No change to its words.",
+    "fr": "Aucun changement du texte.",
+    "ro": "Nicio schimbare a textului.",
+    "de": "Keine Änderung am Text."
+  },
+  "pages.changes-draft": {
+    "en": "Not published yet",
+    "fr": "Pas encore publié",
+    "ro": "Încă nepublicat",
+    "de": "Noch nicht veröffentlicht"
+  },
+  "pages.changes-draft-title": {
+    "en": "Draft",
+    "fr": "Brouillon",
+    "ro": "Ciornă",
+    "de": "Entwurf"
+  },
+  "pages.mail": {
+    "en": "Email me about pages",
+    "fr": "M'écrire au sujet des pages",
+    "ro": "Trimite-mi email despre pagini",
+    "de": "Per E-Mail über Seiten informieren"
+  },
+  "pages.agent-chosen": {
+    "en": "{{n}} of {{of}} chosen",
+    "fr": "{{n}} sur {{of}} choisies",
+    "ro": "{{n}} din {{of}} alese",
+    "de": "{{n}} von {{of}} gewählt"
+  },
+  "pages.agent-welcome": {
+    "en": "What should change?",
+    "fr": "Que faut-il changer ?",
+    "ro": "Ce să schimbăm?",
+    "de": "Was soll sich ändern?"
+  },
+  "pages.agent-keys": {
+    "en": "Enter to send · Shift+Enter for a new line",
+    "fr": "Entrée pour envoyer · Maj+Entrée pour une ligne",
+    "ro": "Enter pentru trimitere · Shift+Enter pentru rând nou",
+    "de": "Enter zum Senden · Umschalt+Enter für eine neue Zeile"
+  },
+  "pages.agent-kind-page": {
+    "en": "New page",
+    "fr": "Nouvelle page",
+    "ro": "Pagină nouă",
+    "de": "Neue Seite"
+  },
+  "pages.agent-kind-text": {
+    "en": "Words",
+    "fr": "Texte",
+    "ro": "Text",
+    "de": "Text"
+  },
+  "pages.agent-kind-table": {
+    "en": "Table",
+    "fr": "Tableau",
+    "ro": "Tabel",
+    "de": "Tabelle"
+  },
+  "pages.agent-kind-rows": {
+    "en": "Rows",
+    "fr": "Lignes",
+    "ro": "Rânduri",
+    "de": "Zeilen"
+  },
+  "pages.agent-kind-html": {
+    "en": "HTML",
+    "fr": "HTML",
+    "ro": "HTML",
+    "de": "HTML"
+  },
+  "pages.agent-idea-summary": {
+    "en": "Add a short summary at the top",
+    "fr": "Ajouter un court résumé en haut",
+    "ro": "Adaugă un scurt rezumat sus",
+    "de": "Oben eine kurze Zusammenfassung einfügen"
+  },
+  "pages.agent-idea-table": {
+    "en": "Turn a list into a colourful table",
+    "fr": "Transformer une liste en tableau coloré",
+    "ro": "Transformă o listă într-un tabel colorat",
+    "de": "Eine Liste in eine bunte Tabelle verwandeln"
+  },
+  "pages.agent-idea-quiz": {
+    "en": "Write five quiz questions on this page",
+    "fr": "Écrire cinq questions de quiz sur cette page",
+    "ro": "Scrie cinci întrebări de test despre pagină",
+    "de": "Fünf Quizfragen zu dieser Seite schreiben"
+  },
+  "pages.agent-idea-simpler": {
+    "en": "Make it simpler for younger readers",
+    "fr": "Simplifier pour de plus jeunes lecteurs",
+    "ro": "Simplifică pentru cititori mai mici",
+    "de": "Für jüngere Leser vereinfachen"
+  },
+  "pages.agent-part": {
+    "en": "Change {{n}} blocks of {{page}}",
+    "fr": "Modifier {{n}} blocs de {{page}}",
+    "ro": "Schimbă {{n}} blocuri din {{page}}",
+    "de": "{{n}} Blöcke von {{page}} ändern"
+  },
+  "pages.agent-part-gone": {
+    "en": "The part it would change has been edited since. Ask again.",
+    "fr": "La partie à modifier a changé depuis. Redemandez.",
+    "ro": "Partea de schimbat a fost editată între timp. Întreabă din nou.",
+    "de": "Der zu ändernde Teil wurde inzwischen bearbeitet. Bitte erneut fragen."
+  },
+  "pages.palette": {
+    "en": "Palette",
+    "fr": "Palette",
+    "ro": "Paletă",
+    "de": "Palette"
+  },
+  "pages.agent-colours": {
+    "en": "Colour {{n}} blocks of {{page}}",
+    "fr": "Colorer {{n}} blocs de {{page}}",
+    "ro": "Colorează {{n}} blocuri din {{page}}",
+    "de": "{{n}} Blöcke von {{page}} einfärben"
+  },
+  "pages.agent-kind-colours": {
+    "en": "Colours",
+    "fr": "Couleurs",
+    "ro": "Culori",
+    "de": "Farben"
+  },
+  "pages.contents": {
+    "en": "Contents",
+    "fr": "Sommaire",
+    "ro": "Cuprins",
+    "de": "Inhalt"
+  },
+  "pages.agent-error-busy": {
+    "en": "The AI is busy right now. Try again in a moment.",
+    "fr": "L'IA est occupée. Réessayez dans un instant.",
+    "ro": "AI-ul este ocupat acum. Încearcă din nou peste puțin timp.",
+    "de": "Die KI ist gerade ausgelastet. Gleich noch einmal versuchen."
+  },
+  "pages.agent-error-limit": {
+    "en": "The AI has reached its limit for now. Try again later, or use another key.",
+    "fr": "L'IA a atteint sa limite pour l'instant. Réessayez plus tard ou utilisez une autre clé.",
+    "ro": "AI-ul și-a atins limita deocamdată. Încearcă mai târziu sau folosește altă cheie.",
+    "de": "Die KI hat ihr Limit vorerst erreicht. Später erneut versuchen oder einen anderen Schlüssel nutzen."
+  },
+  "pages.agent-error": {
+    "en": "The AI could not answer.",
+    "fr": "L'IA n'a pas pu répondre.",
+    "ro": "AI-ul nu a putut răspunde.",
+    "de": "Die KI konnte nicht antworten."
+  },
+  "pages.agent-retry": {
+    "en": "Try again",
+    "fr": "Réessayer",
+    "ro": "Încearcă din nou",
+    "de": "Erneut versuchen"
+  },
+  "pages.agent-open-panel": {
+    "en": "Open the agent",
+    "fr": "Ouvrir l'agent",
+    "ro": "Deschide agentul",
+    "de": "Agent öffnen"
+  },
+  "pages.agent-colours-one": {
+    "en": "Colour a block of {{page}}",
+    "fr": "Colorer un bloc de {{page}}",
+    "ro": "Colorează un bloc din {{page}}",
+    "de": "Einen Block von {{page}} einfärben"
+  },
+  "pages.agent-steps-one": {
+    "en": "1 step",
+    "fr": "1 étape",
+    "ro": "1 pas",
+    "de": "1 Schritt"
+  },
+  "pages.agent-mode": {
+    "en": "When it proposes",
+    "fr": "Quand il propose",
+    "ro": "Când propune",
+    "de": "Wenn es vorschlägt"
+  },
+  "pages.agent-mode-ask": {
+    "en": "Ask first",
+    "fr": "Demander d'abord",
+    "ro": "Întreabă întâi",
+    "de": "Erst fragen"
+  },
+  "pages.agent-mode-auto": {
+    "en": "Apply automatically",
+    "fr": "Appliquer automatiquement",
+    "ro": "Aplică automat",
+    "de": "Automatisch anwenden"
+  },
+  "pages.agent-back-before": {
+    "en": "Back to before this",
+    "fr": "Revenir avant ceci",
+    "ro": "Înapoi la dinainte",
+    "de": "Zurück zu davor"
+  },
+  "pages.agent-back-title": {
+    "en": "Go back to the page as it was before this?",
+    "fr": "Revenir à la page telle qu'elle était avant ?",
+    "ro": "Revii la pagina de dinainte?",
+    "de": "Zur Seite von vorher zurückkehren?"
+  },
+  "pages.agent-back-about": {
+    "en": "The page has changed since. Going back takes those later changes away too — they stay in the page's history, to bring back.",
+    "fr": "La page a changé depuis. Revenir retire aussi ces changements — ils restent dans l'historique.",
+    "ro": "Pagina s-a schimbat de atunci. Revenirea șterge și acele schimbări — rămân în istoricul paginii.",
+    "de": "Die Seite hat sich seitdem geändert. Zurück nimmt auch diese Änderungen — sie bleiben im Verlauf."
+  },
+  "pages.lock": {
+    "en": "Lock page",
+    "fr": "Verrouiller la page",
+    "ro": "Blochează pagina",
+    "de": "Seite sperren"
+  },
+  "pages.palette-pill-default": {
+    "en": "Default",
+    "fr": "Par défaut",
+    "ro": "Implicit",
+    "de": "Standard"
+  },
+  "pages.palette-pill-cover": {
+    "en": "Cover",
+    "fr": "Couverture",
+    "ro": "Copertă",
+    "de": "Titelbild"
+  },
+  "pages.updated-label": {
+    "en": "Updated",
+    "fr": "Mise à jour",
+    "ro": "Actualizată",
+    "de": "Aktualisiert"
+  },
+  "pages.agent-new-page-plain": {
+    "en": "New page “{{name}}”",
+    "fr": "Nouvelle page « {{name}} »",
+    "ro": "Pagină nouă „{{name}}”",
+    "de": "Neue Seite „{{name}}“"
+  },
+  "pages.search-rows": {
+    "en": "Type to search",
+    "fr": "Tapez pour rechercher",
+    "ro": "Scrie pentru a căuta",
+    "de": "Tippen, um zu suchen"
+  },
+  "pages.agent-cut": {
+    "en": "Take {{n}} blocks off {{page}}",
+    "fr": "Retirer {{n}} blocs de {{page}}",
+    "ro": "Scoate {{n}} blocuri din {{page}}",
+    "de": "{{n}} Blöcke von {{page}} entfernen"
+  },
+  "pages.agent-cut-one": {
+    "en": "Take one block off {{page}}",
+    "fr": "Retirer un bloc de {{page}}",
+    "ro": "Scoate un bloc din {{page}}",
+    "de": "Einen Block von {{page}} entfernen"
+  },
+  "pages.agent-kind-cut": {
+    "en": "Removed",
+    "fr": "Retiré",
+    "ro": "Scos",
+    "de": "Entfernt"
+  },
+  "pages.walk-back": {
+    "en": "Back",
+    "fr": "Retour",
+    "ro": "Înapoi",
+    "de": "Zurück"
+  },
+  "pages.walk-on": {
+    "en": "Forward",
+    "fr": "Suivant",
+    "ro": "Înainte",
+    "de": "Vorwärts"
+  },
+  "pages.agent-retry-prompt": {
+    "en": "That could not be written: {{error}}. Please propose it again, in a way the page will take.",
+    "fr": "Cela n'a pas pu être écrit : {{error}}. Proposez-le à nouveau, d'une manière que la page accepte.",
+    "ro": "Nu s-a putut scrie: {{error}}. Propune din nou, într-un fel pe care pagina îl acceptă.",
+    "de": "Das ließ sich nicht schreiben: {{error}}. Schlage es noch einmal vor, so wie die Seite es annimmt."
+  },
+  "pages.close": {
+    "en": "Close",
+    "fr": "Fermer",
+    "ro": "Închide",
+    "de": "Schließen"
+  },
+  "pages.notes-foot": {
+    "en": "Notes",
+    "fr": "Notes",
+    "ro": "Note",
+    "de": "Anmerkungen"
+  },
+  "pages.reading": {
+    "en": "Reading mode",
+    "fr": "Mode lecture",
+    "ro": "Mod citire",
+    "de": "Lesemodus"
+  },
+  "pages.reading-leave": {
+    "en": "Leave reading mode",
+    "fr": "Quitter le mode lecture",
+    "ro": "Ieși din modul citire",
+    "de": "Lesemodus verlassen"
+  },
+  "pages.export-book": {
+    "en": "Export book as PDF",
+    "fr": "Exporter le livre en PDF",
+    "ro": "Exportă cartea ca PDF",
+    "de": "Buch als PDF exportieren"
+  },
+  "pages.chapter-n": {
+    "en": "Chapter {{n}}",
+    "fr": "Chapitre {{n}}",
+    "ro": "Capitolul {{n}}",
+    "de": "Kapitel {{n}}"
+  },
+  "pages.back-to-top": {
+    "en": "Back to the top",
+    "fr": "Revenir en haut",
+    "ro": "Înapoi sus",
+    "de": "Zurück nach oben"
+  },
+  "pages.template-use": {
+    "en": "Use as a template",
+    "fr": "Utiliser comme modèle",
+    "ro": "Folosește ca șablon",
+    "de": "Als Vorlage verwenden"
+  },
+  "pages.start-from": {
+    "en": "Start from",
+    "fr": "Partir de",
+    "ro": "Pornește de la",
+    "de": "Ausgehend von"
+  },
+  "pages.blank": {
+    "en": "A blank page",
+    "fr": "Une page vide",
+    "ro": "O pagină goală",
+    "de": "Eine leere Seite"
+  },
+  "chart.table-n": {
+    "en": "Table {{n}}",
+    "fr": "Tableau {{n}}",
+    "ro": "Tabelul {{n}}",
+    "de": "Tabelle {{n}}"
+  },
+  "chart.this-table": {
+    "en": "This page's table",
+    "fr": "Le tableau de la page",
+    "ro": "Tabelul paginii",
+    "de": "Die Tabelle der Seite"
+  },
+  "pages.agent-kind-chart": {
+    "en": "Charts",
+    "fr": "Graphiques",
+    "ro": "Grafice",
+    "de": "Diagramme"
+  },
+  "pages.folder-new": {
+    "en": "New",
+    "fr": "Nouveau",
+    "ro": "Nou",
+    "de": "Neu"
+  },
+  "pages.folder-count": {
+    "en": "{{count}} pages",
+    "fr": "{{count}} pages",
+    "ro": "{{count}} pagini",
+    "de": "{{count}} Seiten"
+  },
+  "pages.folder-count-one": {
+    "en": "1 page",
+    "fr": "1 page",
+    "ro": "1 pagină",
+    "de": "1 Seite"
+  },
+  "pages.sign-up": {
+    "en": "Sign up",
+    "fr": "S'inscrire",
+    "ro": "Înscrie-te",
+    "de": "Anmelden"
+  },
+  "pages.choose-time": {
+    "en": "Choose a time",
+    "fr": "Choisir un créneau",
+    "ro": "Alege o oră",
+    "de": "Termin wählen"
+  },
+  "pages.give-back": {
+    "en": "Give back {{what}}",
+    "fr": "Libérer {{what}}",
+    "ro": "Renunță la {{what}}",
+    "de": "{{what}} freigeben"
+  },
+  "pages.all-taken": {
+    "en": "Every time is taken.",
+    "fr": "Tous les créneaux sont pris.",
+    "ro": "Toate orele sunt ocupate.",
+    "de": "Alle Termine sind vergeben."
+  },
+  "pages.sign-up-cancel": {
+    "en": "Take back {{who}}’s sign-up",
+    "fr": "Annuler l’inscription de {{who}}",
+    "ro": "Anulează înscrierea lui {{who}}",
+    "de": "Anmeldung von {{who}} zurücknehmen"
+  },
+  "pages.action-unknown": {
+    "en": "No action called {{name}} in this app.",
+    "fr": "Aucune action {{name}} dans cette application.",
+    "ro": "Nicio acțiune numită {{name}} în această aplicație.",
+    "de": "Keine Aktion {{name}} in dieser App."
+  },
+  "pages.live": {
+    "en": "Live",
+    "fr": "En direct",
+    "ro": "În timp real",
+    "de": "Live"
+  },
+  "pages.live-hint": {
+    "en": "When someone else changes this table, you see it right away, without reloading. It also opens faster next time.",
+    "fr": "Quand quelqu’un d’autre modifie ce tableau, vous le voyez tout de suite, sans recharger. Il s’ouvre aussi plus vite la fois suivante.",
+    "ro": "Când altcineva schimbă acest tabel, vedeți imediat, fără reîncărcare. Data viitoare se deschide și mai repede.",
+    "de": "Wenn jemand anderes diese Tabelle ändert, sehen Sie es sofort, ohne neu zu laden. Beim nächsten Mal öffnet sie sich auch schneller."
+  },
+  "pages.field-words": {
+    "en": "What it asks or holds: “Will you come?”",
+    "fr": "Ce qu’elle demande ou contient : « Viendrez-vous ? »",
+    "ro": "Ce întreabă sau conține: „Veniți?”",
+    "de": "Was sie fragt oder enthält: „Kommen Sie mit?“"
+  },
+  "pages.column-words": {
+    "en": "Words for {{name}}",
+    "fr": "Libellé de {{name}}",
+    "ro": "Textul pentru {{name}}",
+    "de": "Text für {{name}}"
+  },
+  "pages.type-yesno": {
+    "en": "Yes or no",
+    "fr": "Oui ou non",
+    "ro": "Da sau nu",
+    "de": "Ja oder Nein"
+  },
+  "pages.yes-word": {
+    "en": "Yes",
+    "fr": "Oui",
+    "ro": "Da",
+    "de": "Ja"
+  },
+  "pages.no-word": {
+    "en": "No",
+    "fr": "Non",
+    "ro": "Nu",
+    "de": "Nein"
+  },
+  "pages.required": {
+    "en": "Required",
+    "fr": "Obligatoire",
+    "ro": "Obligatoriu",
+    "de": "Pflicht"
+  },
+  "pages.required-for": {
+    "en": "{{name}} is required",
+    "fr": "{{name}} est obligatoire",
+    "ro": "{{name}} este obligatoriu",
+    "de": "{{name}} ist Pflicht"
+  },
+  "pages.still-to-answer": {
+    "en": "Still to answer: {{names}}",
+    "fr": "Reste à répondre : {{names}}",
+    "ro": "Mai e de răspuns: {{names}}",
+    "de": "Noch offen: {{names}}"
+  },
+  "pages.sections": {
+    "en": "Sections",
+    "fr": "Sections",
+    "ro": "Secțiuni",
+    "de": "Bereiche"
+  },
+  "pages.other-pages": {
+    "en": "Pages",
+    "fr": "Pages",
+    "ro": "Pagini",
+    "de": "Seiten"
+  },
+  "pages.templates-count": {
+    "en": "Templates ({{count}})",
+    "fr": "Modèles ({{count}})",
+    "ro": "Șabloane ({{count}})",
+    "de": "Vorlagen ({{count}})"
+  },
+  "pages.type-file": {
+    "en": "Picture or file",
+    "fr": "Image ou fichier",
+    "ro": "Imagine sau fișier",
+    "de": "Bild oder Datei"
+  },
+  "pages.gallery": {
+    "en": "Gallery",
+    "fr": "Galerie",
+    "ro": "Galerie",
+    "de": "Galerie"
+  },
+  "pages.add-pictures": {
+    "en": "Add pictures",
+    "fr": "Ajouter des images",
+    "ro": "Adaugă imagini",
+    "de": "Bilder hinzufügen"
+  },
+  "pages.file-add": {
+    "en": "Add",
+    "fr": "Ajouter",
+    "ro": "Adaugă",
+    "de": "Hinzufügen"
+  },
+  "pages.file-replace": {
+    "en": "Replace",
+    "fr": "Remplacer",
+    "ro": "Înlocuiește",
+    "de": "Ersetzen"
+  },
+  "pages.previous-picture": {
+    "en": "Previous picture",
+    "fr": "Image précédente",
+    "ro": "Imaginea anterioară",
+    "de": "Vorheriges Bild"
+  },
+  "pages.next-picture": {
+    "en": "Next picture",
+    "fr": "Image suivante",
+    "ro": "Imaginea următoare",
+    "de": "Nächstes Bild"
+  },
+  "pages.list-which": {
+    "en": "What should this list?",
+    "fr": "Que doit lister ce bloc ?",
+    "ro": "Ce să listeze?",
+    "de": "Was soll hier stehen?"
+  },
+  "pages.list-which-hint": {
+    "en": "Pick a type, such as an event or a club. Each page of it is a row, and its properties are the columns.",
+    "fr": "Choisissez un type, comme un événement ou un club. Chaque page de ce type est une ligne, ses propriétés sont les colonnes.",
+    "ro": "Alegeți un tip, de exemplu un eveniment sau un club. Fiecare pagină de acel tip e un rând, iar proprietățile sunt coloanele.",
+    "de": "Wählen Sie einen Typ, etwa eine Veranstaltung oder einen Club. Jede Seite davon ist eine Zeile, ihre Eigenschaften sind die Spalten."
+  },
+  "pages.list-type": {
+    "en": "Choose a type",
+    "fr": "Choisir un type",
+    "ro": "Alegeți un tip",
+    "de": "Typ wählen"
+  },
+  "pages.list-type-new": {
+    "en": "A new type…",
+    "fr": "Un nouveau type…",
+    "ro": "Un tip nou…",
+    "de": "Ein neuer Typ…"
+  },
+  "pages.list-type-name": {
+    "en": "New type",
+    "fr": "Nouveau type",
+    "ro": "Tip nou",
+    "de": "Neuer Typ"
+  },
+  "pages.list-properties": {
+    "en": "Properties",
+    "fr": "Propriétés",
+    "ro": "Proprietăți",
+    "de": "Eigenschaften"
+  },
+  "pages.list-properties-of": {
+    "en": "Properties of {{name}}",
+    "fr": "Propriétés de {{name}}",
+    "ro": "Proprietățile tipului {{name}}",
+    "de": "Eigenschaften von {{name}}"
+  },
+  "pages.list-properties-hint": {
+    "en": "Every page of this type fills these in under its title. They are also the columns of its lists.",
+    "fr": "Chaque page de ce type les remplit sous son titre. Ce sont aussi les colonnes de ses listes.",
+    "ro": "Fiecare pagină de acest tip le completează sub titlu. Ele sunt și coloanele listelor sale.",
+    "de": "Jede Seite dieses Typs füllt sie unter ihrem Titel aus. Sie sind auch die Spalten ihrer Listen."
+  },
+  "pages.prop-formula": {
+    "en": "Formula",
+    "fr": "Formule",
+    "ro": "Formulă",
+    "de": "Formel"
+  },
+  "pages.prop-choices": {
+    "en": "Choices, separated by commas",
+    "fr": "Choix, séparés par des virgules",
+    "ro": "Opțiuni, separate prin virgulă",
+    "de": "Auswahl, durch Kommas getrennt"
+  },
+  "pages.prop-new": {
+    "en": "Property",
+    "fr": "Propriété",
+    "ro": "Proprietate",
+    "de": "Eigenschaft"
+  },
+  "pages.prop-add": {
+    "en": "Add a property",
+    "fr": "Ajouter une propriété",
+    "ro": "Adăugați o proprietate",
+    "de": "Eigenschaft hinzufügen"
+  },
+  "pages.prop-remove": {
+    "en": "Remove",
+    "fr": "Retirer",
+    "ro": "Eliminați",
+    "de": "Entfernen"
+  },
+  "magazine.as-front": {
+    "en": "Show as a magazine",
+    "fr": "Afficher en magazine",
+    "ro": "Arată ca revistă",
+    "de": "Als Magazin zeigen"
+  },
+  "magazine.as-table": {
+    "en": "Show as a table",
+    "fr": "Afficher en tableau",
+    "ro": "Arată ca tabel",
+    "de": "Als Tabelle zeigen"
+  },
+  "pages.new-row-title": {
+    "en": "New row",
+    "fr": "Nouvelle ligne",
+    "ro": "Rând nou",
+    "de": "Neue Zeile"
+  },
+  "pages.new-row-add": {
+    "en": "Add",
+    "fr": "Ajouter",
+    "ro": "Adaugă",
+    "de": "Hinzufügen"
+  },
+  "pages.move-column": {
+    "en": "Move {name}: drag, or the arrow keys",
+    "fr": "Déplacer {name} : glisser, ou les flèches",
+    "ro": "Mută {name}: trage, sau săgețile",
+    "de": "{name} verschieben: ziehen oder Pfeiltasten"
+  },
+  "pages.history-changed-by": {
+    "en": "changed by {{who}}",
+    "fr": "modifiée par {{who}}",
+    "ro": "modificată de {{who}}",
+    "de": "geändert von {{who}}"
+  },
+  "pages.history-about-reader": {
+    "en": "When the page changed, by whom, and what they said of it.",
+    "fr": "Quand la page a changé, par qui, et ce qu'ils en ont dit.",
+    "ro": "Când s-a schimbat pagina, cine a schimbat-o și ce a spus despre asta.",
+    "de": "Wann die Seite geändert wurde, von wem, und was sie dazu sagten."
+  },
+  "pages.notes-mine": {
+    "en": "My notes",
+    "fr": "Mes notes",
+    "ro": "Notele mele",
+    "de": "Meine Notizen"
+  },
+  "pages.notes-mine-none": {
+    "en": "No notes of yours on this paragraph yet.",
+    "fr": "Pas encore de notes de vous sur ce paragraphe.",
+    "ro": "Încă nicio notă a dvs. la acest paragraf.",
+    "de": "Noch keine Notizen von Ihnen zu diesem Absatz."
+  },
+  "pages.notes-mine-none-page": {
+    "en": "No notes of yours on this page yet.",
+    "fr": "Pas encore de notes de vous sur cette page.",
+    "ro": "Încă nicio notă a dvs. pe această pagină.",
+    "de": "Noch keine Notizen von Ihnen auf dieser Seite."
+  }
+}

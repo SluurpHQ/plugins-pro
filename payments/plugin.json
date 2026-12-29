@@ -1,0 +1,28 @@
+{
+  "name": "payments",
+  "title": "Payments",
+  "version": "0.1.5",
+  "icon": "icon:card",
+  "description": "Payments online through Stripe, Mollie, Paddle or Lemon Squeezy: payees with their own keys, the provider's own checkout page, payments settled by asking the provider, webhooks checked by their signatures, refunds, and Stripe Connect for sellers. Other plugins take payments through it: billing, the store, pages.",
+  "pitch": "Take payments through Stripe, Mollie, Paddle or Lemon Squeezy, for anything your app sells.",
+  "kind": "feature",
+  "category": "commerce",
+  "keywords": [
+    "payments",
+    "stripe",
+    "mollie",
+    "paddle",
+    "lemon squeezy",
+    "checkout",
+    "stripe connect"
+  ],
+  "license": "MIT",
+  "sluurp": ">=0.4.0",
+  "main": "server/core.ts",
+  "routes": [
+    {
+      "base": "/api/payments"
+    }
+  ],
+  "deps": {}
+}

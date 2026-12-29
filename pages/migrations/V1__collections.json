@@ -1,0 +1,73 @@
+{
+  "collections": [
+    {
+      "name": "_pages",
+      "schema": [
+        { "name": "name", "type": "text" },
+        { "name": "parent", "type": "text" },
+        { "name": "position", "type": "number" },
+        { "name": "data", "type": "json", "required": true }
+      ],
+      "indexes": [{ "name": "tree", "fields": ["parent", "position"] }]
+    },
+    {
+      "name": "_pages_seen",
+      "schema": [
+        { "name": "user", "type": "text", "required": true },
+        { "name": "page", "type": "text", "required": true },
+        { "name": "at", "type": "text" }
+      ],
+      "indexes": [{ "name": "one", "fields": ["user", "page"], "unique": true }, { "name": "by_page", "fields": ["page"] }]
+    },
+    {
+      "name": "_pages_notes",
+      "schema": [
+        { "name": "page", "type": "text", "required": true },
+        { "name": "block", "type": "text" },
+        { "name": "quote", "type": "text" },
+        { "name": "body", "type": "text", "required": true },
+        { "name": "author", "type": "text", "required": true },
+        { "name": "kind", "type": "text" },
+        { "name": "private", "type": "bool" },
+        { "name": "reply_to", "type": "text" },
+        { "name": "edited", "type": "text" }
+      ],
+      "indexes": [{ "name": "by_page", "fields": ["page", "created_at"] }]
+    },
+    {
+      "name": "_pages_mail",
+      "schema": [
+        { "name": "user", "type": "text", "required": true, "unique": true },
+        { "name": "collection", "type": "text" },
+        { "name": "mode", "type": "text" },
+        { "name": "lang", "type": "text" }
+      ]
+    },
+    {
+      "name": "_pages_publishes",
+      "schema": [
+        { "name": "page", "type": "text", "required": true, "unique": true },
+        { "name": "list", "type": "json", "required": true }
+      ]
+    },
+    {
+      "name": "_pages_board_journal",
+      "schema": [
+        { "name": "page", "type": "text", "required": true },
+        { "name": "block", "type": "text", "required": true },
+        { "name": "seq", "type": "number", "required": true },
+        { "name": "ops", "type": "text", "required": true }
+      ],
+      "indexes": [{ "name": "one", "fields": ["page", "block", "seq"], "unique": true }]
+    },
+    {
+      "name": "_pages_mail_queue",
+      "schema": [
+        { "name": "user", "type": "text", "required": true },
+        { "name": "page", "type": "text" },
+        { "name": "line", "type": "text" },
+        { "name": "link", "type": "text" }
+      ]
+    }
+  ]
+}

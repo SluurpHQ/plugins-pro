@@ -1,0 +1,28 @@
+{
+  "collections": [
+    {
+      "name": "_payments",
+      "schema": [
+        { "name": "payee", "type": "text", "required": true },
+        { "name": "account", "type": "text" },
+        { "name": "invoice", "type": "text" },
+        { "name": "amount_cents", "type": "number" },
+        { "name": "currency", "type": "text" },
+        { "name": "date", "type": "text" },
+        { "name": "method", "type": "text" },
+        { "name": "description", "type": "text" },
+        { "name": "purpose", "type": "text" },
+        { "name": "provider", "type": "text" },
+        { "name": "provider_id", "type": "text" },
+        { "name": "status", "type": "text" },
+        { "name": "by", "type": "text" },
+        { "name": "ref", "type": "text" }
+      ],
+      "indexes": [
+        { "name": "by_ref", "fields": ["ref"] },
+        { "name": "by_payer", "fields": ["by"] },
+        { "name": "by_provider", "fields": ["provider", "provider_id"] }
+      ]
+    }
+  ]
+}

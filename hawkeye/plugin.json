@@ -1,0 +1,23 @@
+{
+  "name": "hawkeye",
+  "title": "Hawkeye",
+  "icon": "icon:hawk",
+  "version": "0.2.0",
+  "description": "Hawkeye in the admin: the whole site laid out at once, each page in frames, edited in place on its real code.",
+  "kind": "feature",
+  "category": "developer",
+  "keywords": [
+    "design",
+    "site",
+    "pages",
+    "editor",
+    "hawkeye"
+  ],
+  "license": "MIT",
+  "sluurp": ">=0.3.0",
+  "deps": {
+    "studio": "^0.2.0"
+  },
+  "dev": true,
+  "pitch": "Your whole site at once, every page in frames, edited in place on its real code."
+}

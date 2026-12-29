@@ -1,0 +1,20 @@
+{
+  "name": "calls",
+  "title": "Calls",
+  "version": "0.1.5",
+  "description": "Video calls with screen sharing, straight between the people in them: no media server, connections signed with their end-to-end keys, a relay in Sluurp for strict networks.",
+  "kind": "feature",
+  "category": "communication",
+  "keywords": [
+    "video",
+    "call",
+    "meeting",
+    "webrtc",
+    "peer-to-peer"
+  ],
+  "license": "MIT",
+  "icon": "svg:M4 6h10a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zM16 13l5.2 3.1a.5.5 0 0 0 .8-.4V8.3a.5.5 0 0 0-.8-.4L16 11",
+  "sluurp": ">=0.3.0",
+  "deps": {},
+  "pitch": "Video calls with screen sharing, straight between the people in them, signed with their own keys."
+}

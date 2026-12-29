@@ -1,0 +1,21 @@
+{
+  "name": "billing-be",
+  "title": "Invoicing in Belgium",
+  "version": "0.1.4",
+  "icon": "svg:M5 2v20l2.3-1.5L9.7 22l2.3-1.5 2.3 1.5 2.4-1.5L19 22V2l-2.3 1.5L14.3 2 12 3.5 9.7 2 7.3 3.5zM9 8h6M9 12h6M9 16h4",
+  "description": "Belgian billing: invoices paid by a structured communication (+++126/0001/42843+++), which Belgian banks print on a transfer and read back.",
+  "kind": "integration",
+  "category": "commerce",
+  "keywords": [
+    "belgium",
+    "invoices",
+    "structured communication",
+    "billing"
+  ],
+  "license": "MIT",
+  "main": "billing-be.ts",
+  "sluurp": ">=0.3.0",
+  "deps": {
+    "billing": "^0.1.0"
+  }
+}

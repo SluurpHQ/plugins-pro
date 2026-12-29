@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "description": "The plugins' browser tests (each plugin's e2e/): npx playwright test",
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@sluurp-plugins/blocks": "https://sluurp.org/registry/blocks-0.3.0.tgz"
+  },
+  "type": "module"
+}

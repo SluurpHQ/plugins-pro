@@ -1,0 +1,14 @@
+{
+  "name": "charts-pro",
+  "title": "Charts Pro",
+  "version": "1.0.0",
+  "description": "An example of a third party's commercial plugin: a chart screen in the admin, sold by its publisher in the Marketplace. The end-to-end test releases and buys it.",
+  "pitch": "Charts of your collections, in the admin.",
+  "kind": "feature",
+  "category": "developer",
+  "keywords": ["charts", "example"],
+  "license": "LicenseRef-Sluurp-Extension",
+  "sluurp": ">=0.3.0",
+  "price": { "amount": 19, "currency": "usd" },
+  "deps": {}
+}

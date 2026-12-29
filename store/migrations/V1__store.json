@@ -1,0 +1,106 @@
+{
+  "collections": [
+    {
+      "name": "_store_products",
+      "schema": [
+        { "name": "slug", "type": "text", "required": true },
+        { "name": "title", "type": "text", "required": true },
+        { "name": "pitch", "type": "text" },
+        { "name": "description", "type": "text" },
+        { "name": "kind", "type": "text" },
+        { "name": "category", "type": "text" },
+        { "name": "price_cents", "type": "number" },
+        { "name": "currency", "type": "text" },
+        { "name": "seller", "type": "text" },
+        { "name": "parent", "type": "text" },
+        { "name": "editions", "type": "json" },
+        { "name": "included_with", "type": "text" },
+        { "name": "delivery", "type": "text" },
+        { "name": "icon", "type": "text" },
+        { "name": "cover", "type": "text" },
+        { "name": "media", "type": "json" },
+        { "name": "featured", "type": "bool" },
+        { "name": "active", "type": "bool" },
+        { "name": "data", "type": "json" }
+      ],
+      "indexes": [{ "name": "by_slug", "fields": ["slug"], "unique": true }, { "name": "by_parent", "fields": ["parent"] }]
+    },
+    {
+      "name": "_store_sellers",
+      "schema": [
+        { "name": "name", "type": "text", "required": true },
+        { "name": "email", "type": "text" },
+        { "name": "handle", "type": "text" },
+        { "name": "user", "type": "text" },
+        { "name": "account", "type": "text" },
+        { "name": "ready", "type": "bool" },
+        { "name": "platform", "type": "bool" },
+        { "name": "verified", "type": "bool" }
+      ],
+      "indexes": [{ "name": "by_handle", "fields": ["handle"] }]
+    },
+    {
+      "name": "_store_purchases",
+      "schema": [
+        { "name": "product", "type": "text", "required": true },
+        { "name": "edition", "type": "text" },
+        { "name": "owner", "type": "text", "required": true },
+        { "name": "buyer", "type": "text" },
+        { "name": "seller", "type": "text" },
+        { "name": "amount_cents", "type": "number" },
+        { "name": "fee_cents", "type": "number" },
+        { "name": "currency", "type": "text" },
+        { "name": "payment", "type": "text" },
+        { "name": "status", "type": "text" }
+      ],
+      "indexes": [{ "name": "by_payment", "fields": ["payment"] }, { "name": "by_owner", "fields": ["owner", "product"] }]
+    },
+    {
+      "name": "_store_entitlements",
+      "schema": [
+        { "name": "product", "type": "text", "required": true },
+        { "name": "edition", "type": "text" },
+        { "name": "owner", "type": "text", "required": true },
+        { "name": "source", "type": "text" },
+        { "name": "purchase", "type": "text" },
+        { "name": "revoked", "type": "bool" },
+        { "name": "note", "type": "text" }
+      ],
+      "indexes": [{ "name": "by_owner", "fields": ["owner", "product"] }, { "name": "by_product", "fields": ["product"] }]
+    },
+    {
+      "name": "_store_reviews",
+      "schema": [
+        { "name": "product", "type": "text", "required": true },
+        { "name": "owner", "type": "text", "required": true },
+        { "name": "name", "type": "text" },
+        { "name": "rating", "type": "number", "required": true },
+        { "name": "text", "type": "text" }
+      ],
+      "indexes": [{ "name": "one_per_owner", "fields": ["product", "owner"], "unique": true }]
+    },
+    {
+      "name": "_store_releases",
+      "schema": [
+        { "name": "product", "type": "text", "required": true },
+        { "name": "version", "type": "text", "required": true },
+        { "name": "key_id", "type": "text" },
+        { "name": "key", "type": "text" },
+        { "name": "notes", "type": "text" },
+        { "name": "size", "type": "number" }
+      ],
+      "indexes": [{ "name": "by_release", "fields": ["product", "version"], "unique": true }]
+    },
+    {
+      "name": "_store_files",
+      "schema": [
+        { "name": "product", "type": "text", "required": true },
+        { "name": "version", "type": "text" },
+        { "name": "name", "type": "text", "required": true },
+        { "name": "size", "type": "number" },
+        { "name": "sealed", "type": "bool" }
+      ],
+      "indexes": [{ "name": "by_product", "fields": ["product", "version"] }]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "board",
+  "title": "Board",
+  "version": "0.1.3",
+  "icon": "svg:M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM7 7h4v4H7zM14 13h3v4h-3zM11 11l3 2",
+  "description": "A whiteboard inside any document, edited by everyone on the page at once: notes, shapes, sections, links, votes, a pen, a timer and mind maps.",
+  "kind": "feature",
+  "category": "content",
+  "keywords": [
+    "whiteboard",
+    "board",
+    "canvas",
+    "collaboration",
+    "mind map"
+  ],
+  "license": "MIT",
+  "sluurp": ">=0.3.0",
+  "deps": {
+    "blocks": "^0.3.0",
+    "npm:roughjs": "^4.6.6"
+  },
+  "pitch": "A whiteboard inside any document, edited by everyone on the page at once."
+}

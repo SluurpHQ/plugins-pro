@@ -1,0 +1,278 @@
+{
+  "billing.manage-only": {
+    "en": "Only those who manage billing may do that.",
+    "fr": "Seuls les gestionnaires de la facturation peuvent faire cela.",
+    "ro": "Doar cei care gestionează facturarea pot face asta.",
+    "de": "Nur wer die Abrechnung verwaltet, darf das."
+  },
+  "billing.sign-in": {
+    "en": "Sign in to see billing.",
+    "fr": "Connectez-vous pour voir la facturation.",
+    "ro": "Autentificați-vă pentru a vedea facturarea.",
+    "de": "Melden Sie sich an, um die Abrechnung zu sehen."
+  },
+  "billing.not-yours": {
+    "en": "That is not an account you pay for.",
+    "fr": "Ce n'est pas un compte dont vous êtes responsable.",
+    "ro": "Nu este un cont pe care îl plătiți.",
+    "de": "Für dieses Konto zahlen Sie nicht."
+  },
+  "billing.manage-rule": {
+    "en": "The manage rule does not read: {error}",
+    "fr": "La règle de gestion est illisible : {error}",
+    "ro": "Regula de gestionare nu poate fi citită: {error}",
+    "de": "Die Verwaltungsregel ist nicht lesbar: {error}"
+  },
+  "billing.bad-date": {
+    "en": "{value} is not a date (YYYY-MM-DD).",
+    "fr": "{value} n'est pas une date (AAAA-MM-JJ).",
+    "ro": "{value} nu este o dată (AAAA-LL-ZZ).",
+    "de": "{value} ist kein Datum (JJJJ-MM-TT)."
+  },
+  "billing.date-range": {
+    "en": "That date is out of range.",
+    "fr": "Cette date est hors limites.",
+    "ro": "Data este în afara intervalului.",
+    "de": "Dieses Datum liegt außerhalb des Bereichs."
+  },
+  "billing.not-found": {
+    "en": "Not found: {what}.",
+    "fr": "Introuvable : {what}.",
+    "ro": "Nu a fost găsit: {what}.",
+    "de": "Nicht gefunden: {what}."
+  },
+  "billing.issuer-name": {
+    "en": "An issuer needs a name.",
+    "fr": "Un émetteur doit avoir un nom.",
+    "ro": "Un emitent are nevoie de un nume.",
+    "de": "Ein Rechnungssteller braucht einen Namen."
+  },
+  "billing.provider": {
+    "en": "Online payments are Stripe, Mollie, or none.",
+    "fr": "Le paiement en ligne est Stripe, Mollie ou aucun.",
+    "ro": "Plata online este Stripe, Mollie sau niciuna.",
+    "de": "Online-Zahlung ist Stripe, Mollie oder keine."
+  },
+  "billing.issuer-has-invoices": {
+    "en": "This issuer has invoices; it stays so they can still be read.",
+    "fr": "Cet émetteur a des factures ; il reste pour qu'elles restent lisibles.",
+    "ro": "Acest emitent are facturi; rămâne ca ele să poată fi citite.",
+    "de": "Dieser Rechnungssteller hat Rechnungen; er bleibt, damit sie lesbar bleiben."
+  },
+  "billing.item-name": {
+    "en": "An item needs a name.",
+    "fr": "Un article doit avoir un nom.",
+    "ro": "Un articol are nevoie de un nume.",
+    "de": "Ein Artikel braucht einen Namen."
+  },
+  "billing.unit": {
+    "en": "The unit is one of: {units}.",
+    "fr": "L'unité est l'une de : {units}.",
+    "ro": "Unitatea este una dintre: {units}.",
+    "de": "Die Einheit ist eine von: {units}."
+  },
+  "billing.price-range": {
+    "en": "A price is between 0 and {most}.",
+    "fr": "Un prix est compris entre 0 et {most}.",
+    "ro": "Un preț este între 0 și {most}.",
+    "de": "Ein Preis liegt zwischen 0 und {most}."
+  },
+  "billing.ends-before": {
+    "en": "It ends before it starts.",
+    "fr": "La fin est avant le début.",
+    "ro": "Se termină înainte să înceapă.",
+    "de": "Das Ende liegt vor dem Beginn."
+  },
+  "billing.weekdays": {
+    "en": "Say which weekdays.",
+    "fr": "Indiquez les jours de la semaine.",
+    "ro": "Alegeți zilele săptămânii.",
+    "de": "Geben Sie die Wochentage an."
+  },
+  "billing.quantity": {
+    "en": "The quantity is between 0 and 1000.",
+    "fr": "La quantité est comprise entre 0 et 1000.",
+    "ro": "Cantitatea este între 0 și 1000.",
+    "de": "Die Menge liegt zwischen 0 und 1000."
+  },
+  "billing.for-whom": {
+    "en": "For whom?",
+    "fr": "Pour qui ?",
+    "ro": "Pentru cine?",
+    "de": "Für wen?"
+  },
+  "billing.what-for": {
+    "en": "What is it for?",
+    "fr": "Pour quoi ?",
+    "ro": "Pentru ce?",
+    "de": "Wofür?"
+  },
+  "billing.line-too-big": {
+    "en": "That is more than one line may be.",
+    "fr": "C'est plus qu'une ligne ne peut compter.",
+    "ro": "Este mai mult decât poate avea o linie.",
+    "de": "Das ist mehr, als eine Zeile betragen darf."
+  },
+  "billing.on-invoice": {
+    "en": "It is on an invoice already; cancel the invoice to take it off.",
+    "fr": "Elle figure déjà sur une facture ; annulez la facture pour la retirer.",
+    "ro": "Este deja pe o factură; anulați factura pentru a o scoate.",
+    "de": "Sie steht bereits auf einer Rechnung; stornieren Sie die Rechnung, um sie zu entfernen."
+  },
+  "billing.period-backwards": {
+    "en": "The period ends before it starts.",
+    "fr": "La période se termine avant de commencer.",
+    "ro": "Perioada se termină înainte să înceapă.",
+    "de": "Der Zeitraum endet vor seinem Beginn."
+  },
+  "billing.paid-some": {
+    "en": "Something was paid on it; delete or move the payment first.",
+    "fr": "Un paiement y est lié ; supprimez ou déplacez-le d'abord.",
+    "ro": "S-a plătit ceva pe ea; ștergeți sau mutați mai întâi plata.",
+    "de": "Darauf wurde bereits gezahlt; löschen oder verschieben Sie zuerst die Zahlung."
+  },
+  "billing.nothing-owed": {
+    "en": "Nothing is owed on it.",
+    "fr": "Rien n'est dû sur cette facture.",
+    "ro": "Nu se datorează nimic pe ea.",
+    "de": "Darauf ist nichts offen."
+  },
+  "billing.amount-range": {
+    "en": "An amount between 0.01 and {most}.",
+    "fr": "Un montant entre 0,01 et {most}.",
+    "ro": "O sumă între 0,01 și {most}.",
+    "de": "Ein Betrag zwischen 0,01 und {most}."
+  },
+  "billing.paid-online": {
+    "en": "Paid online; refund it with the payment provider.",
+    "fr": "Payé en ligne ; remboursez-le via le prestataire de paiement.",
+    "ro": "Plătit online; rambursați prin furnizorul de plăți.",
+    "de": "Online bezahlt; erstatten Sie es beim Zahlungsanbieter."
+  },
+  "billing.not-reservable": {
+    "en": "This is not something to reserve.",
+    "fr": "Ceci ne se réserve pas.",
+    "ro": "Acesta nu este ceva de rezervat.",
+    "de": "Das kann man nicht reservieren."
+  },
+  "billing.too-late": {
+    "en": "{date} is too late to reserve or cancel.",
+    "fr": "Il est trop tard pour réserver ou annuler le {date}.",
+    "ro": "Este prea târziu pentru a rezerva sau anula pe {date}.",
+    "de": "Für den {date} ist es zu spät zum Reservieren oder Stornieren."
+  },
+  "billing.wallet-short": {
+    "en": "The wallet holds {have}; this needs {need}. Top it up first.",
+    "fr": "Le portefeuille contient {have} ; il faut {need}. Rechargez-le d'abord.",
+    "ro": "Portofelul are {have}; e nevoie de {need}. Alimentați-l mai întâi.",
+    "de": "Das Guthaben beträgt {have}; nötig sind {need}. Laden Sie es zuerst auf."
+  },
+  "billing.back-page": {
+    "en": "Say which page to come back to.",
+    "fr": "Indiquez la page de retour.",
+    "ro": "Indicați pagina de revenire.",
+    "de": "Geben Sie die Rücksprungseite an."
+  },
+  "billing.not-online": {
+    "en": "{name} does not take payments online.",
+    "fr": "{name} n'accepte pas les paiements en ligne.",
+    "ro": "{name} nu acceptă plăți online.",
+    "de": "{name} nimmt keine Online-Zahlungen an."
+  },
+  "billing.nothing-left": {
+    "en": "Nothing is left to pay on it.",
+    "fr": "Il ne reste rien à payer.",
+    "ro": "Nu a mai rămas nimic de plată.",
+    "de": "Darauf ist nichts mehr zu zahlen."
+  },
+  "billing.topup-range": {
+    "en": "A top-up is between {least} and {most}.",
+    "fr": "Une recharge est comprise entre {least} et {most}.",
+    "ro": "O alimentare este între {least} și {most}.",
+    "de": "Eine Aufladung liegt zwischen {least} und {most}."
+  },
+  "billing.provider-error": {
+    "en": "{provider}: {error}",
+    "fr": "{provider} : {error}",
+    "ro": "{provider}: {error}",
+    "de": "{provider}: {error}"
+  },
+  "billing.no-pay-page": {
+    "en": "{provider} gave no page to pay on.",
+    "fr": "{provider} n'a pas fourni de page de paiement.",
+    "ro": "{provider} nu a oferit o pagină de plată.",
+    "de": "{provider} hat keine Zahlungsseite geliefert."
+  },
+  "billing.not-signed": {
+    "en": "Not signed by the payment provider.",
+    "fr": "Non signé par le prestataire de paiement.",
+    "ro": "Nu este semnat de furnizorul de plăți.",
+    "de": "Nicht vom Zahlungsanbieter signiert."
+  },
+  "billing.match-seen": {
+    "en": "already recorded",
+    "fr": "déjà enregistré",
+    "ro": "deja înregistrat",
+    "de": "bereits erfasst"
+  },
+  "billing.match-none": {
+    "en": "no invoice has this reference",
+    "fr": "aucune facture n'a cette communication",
+    "ro": "nicio factură nu are această referință",
+    "de": "keine Rechnung hat diese Referenz"
+  },
+  "billing.wallet": {
+    "en": "wallet",
+    "fr": "portefeuille",
+    "ro": "portofel",
+    "de": "Guthaben"
+  },
+  "billing.lead-taken": {
+    "en": "Another issuer's references already start with {lead}.",
+    "fr": "Les communications d'un autre émetteur commencent déjà par {lead}.",
+    "ro": "Referințele altui emitent încep deja cu {lead}.",
+    "de": "Die Referenzen eines anderen Rechnungsstellers beginnen bereits mit {lead}."
+  },
+  "billing.too-many-issuers": {
+    "en": "Nine issuers is the most one school can have.",
+    "fr": "Neuf émetteurs au maximum par école.",
+    "ro": "Cel mult nouă emitenți pentru o școală.",
+    "de": "Höchstens neun Rechnungssteller pro Schule."
+  },
+  "billing.reminder-subject": {
+    "en": "Reminder: invoice {number}, {amount} to pay",
+    "fr": "Rappel : facture {number}, {amount} à payer",
+    "ro": "Reamintire: factura {number}, {amount} de plată",
+    "de": "Erinnerung: Rechnung {number}, {amount} offen"
+  },
+  "billing.reminder-body": {
+    "en": "Hello,\n\nInvoice {number} from {issuer} was due on {due}, and {amount} is still to pay.",
+    "fr": "Bonjour,\n\nLa facture {number} de {issuer} était à payer pour le {due}, et {amount} reste à régler.",
+    "ro": "Bună ziua,\n\nFactura {number} de la {issuer} era scadentă pe {due}, iar {amount} rămâne de plată.",
+    "de": "Guten Tag,\n\ndie Rechnung {number} von {issuer} war am {due} fällig, und {amount} sind noch offen."
+  },
+  "billing.reminder-pay-ref": {
+    "en": "Please transfer it to {iban} with the reference {reference}.",
+    "fr": "Merci de le virer sur le compte {iban} avec la communication {reference}.",
+    "ro": "Vă rugăm să transferați suma în contul {iban}, cu referința {reference}.",
+    "de": "Bitte überweisen Sie den Betrag auf {iban} mit der Mitteilung {reference}."
+  },
+  "billing.reminder-pay": {
+    "en": "Please transfer it to {iban}.",
+    "fr": "Merci de le virer sur le compte {iban}.",
+    "ro": "Vă rugăm să transferați suma în contul {iban}.",
+    "de": "Bitte überweisen Sie den Betrag auf {iban}."
+  },
+  "billing.reminder-link": {
+    "en": "The invoice, with a code your banking app can scan: {link}",
+    "fr": "La facture, avec un code que votre app bancaire peut scanner : {link}",
+    "ro": "Factura, cu un cod pe care aplicația băncii îl poate scana: {link}",
+    "de": "Die Rechnung, mit einem Code für Ihre Banking-App: {link}"
+  },
+  "billing.reminder-paid": {
+    "en": "If you have paid in the last few days, thank you, and please disregard this message.",
+    "fr": "Si vous avez payé ces derniers jours, merci, et ne tenez pas compte de ce message.",
+    "ro": "Dacă ați plătit în ultimele zile, vă mulțumim și vă rugăm să ignorați acest mesaj.",
+    "de": "Falls Sie in den letzten Tagen bezahlt haben, danke, und betrachten Sie diese Nachricht als gegenstandslos."
+  }
+}

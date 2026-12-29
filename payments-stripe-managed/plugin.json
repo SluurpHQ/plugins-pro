@@ -1,0 +1,24 @@
+{
+  "name": "payments-stripe-managed",
+  "title": "Stripe Managed Payments",
+  "version": "0.1.4",
+  "icon": "icon:card",
+  "description": "Stripe Managed Payments for the payments plugin: Stripe as the merchant of record (purchases \"Sold through Link\"), which charges the sales tax and pays it where it is due. A Stripe Checkout session per payment with the product's tax code, signed webhook calls as Stripe's. For digital products; no Connect.",
+  "pitch": "Take payments with Stripe as your merchant of record, sales tax handled.",
+  "kind": "integration",
+  "category": "commerce",
+  "keywords": [
+    "stripe",
+    "managed payments",
+    "merchant of record",
+    "sales tax",
+    "vat",
+    "link"
+  ],
+  "license": "MIT",
+  "sluurp": ">=0.4.0",
+  "main": "server/stripe-managed.ts",
+  "deps": {
+    "payments": "^0.1.1"
+  }
+}

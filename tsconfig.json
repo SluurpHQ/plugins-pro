@@ -1,0 +1,6 @@
+{
+  "//": "Sluurp's types for editors: `sluurp types` writes .sluurp/tsconfig.json (not committed), as a served app gets it.",
+  "extends": "./.sluurp/tsconfig.json",
+  "include": ["types/*.d.ts", "*/**/*.ts", "*/**/*.tsx"],
+  "exclude": [".sluurp", "vendor", "node_modules"]
+}

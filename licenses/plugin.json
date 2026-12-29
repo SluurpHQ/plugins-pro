@@ -1,0 +1,26 @@
+{
+  "name": "licenses",
+  "title": "Licences",
+  "icon": "icon:key",
+  "version": "0.1.5",
+  "description": "A licence server for your own software: products with their own key prefix, licences signed with your key (Ed25519), activation bound to one server, moves, revocation lists, and a ledger of everything issued.",
+  "pitch": "Issue, activate and revoke signed licences for the software you sell.",
+  "kind": "feature",
+  "category": "commerce",
+  "keywords": [
+    "licences",
+    "licence keys",
+    "activation",
+    "ed25519",
+    "software"
+  ],
+  "license": "MIT",
+  "sluurp": ">=0.3.0",
+  "routes": [
+    {
+      "base": "/api/licenses",
+      "maxBody": 512
+    }
+  ],
+  "deps": {}
+}

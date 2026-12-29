@@ -1,0 +1,22 @@
+{
+  "name": "payments-stripe",
+  "title": "Stripe",
+  "version": "0.1.1",
+  "icon": "icon:card",
+  "description": "Stripe for the payments plugin: Stripe Checkout for each payment, its signed webhook calls, and Stripe Connect for a marketplace's sellers, paid less the platform's fee.",
+  "pitch": "Take payments with Stripe Checkout, and pay sellers with Stripe Connect.",
+  "kind": "integration",
+  "category": "commerce",
+  "keywords": [
+    "stripe",
+    "checkout",
+    "stripe connect",
+    "cards"
+  ],
+  "license": "MIT",
+  "sluurp": ">=0.4.0",
+  "main": "server/stripe.ts",
+  "deps": {
+    "payments": "^0.1.0"
+  }
+}
